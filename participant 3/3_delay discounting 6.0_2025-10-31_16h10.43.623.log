@@ -1,0 +1,1416 @@
+11.3497 	INFO 	Loaded monitor calibration from ['2025_08_12 10:28']
+11.3671 	WARNING 	User requested fullscreen with size [1536  864], but screen is actually [1920, 1080]. Using actual size
+11.6148 	INFO 	Using renderer 'Intel(R) Iris(R) Xe Graphics' for graphics
+11.6148 	INFO 	OpenGL version supported by driver is 4..
+12.0382 	EXP 	Created window1 = Window(allowGUI=False, allowStencil=False, autoLog=True, backendConf=UNKNOWN, backgroundFit=<method-wrapper '__getattribute__' of attributeSetter object at 0x00000149B3584BB0>, backgroundImage=<method-wrapper '__getattribute__' of attributeSetter object at 0x00000149B3584B50>, bitsMode=UNKNOWN, blendMode='avg', bpc=(8, 8, 8), color=array([0, 0, 0]), colorSpace='rgb', depthBits=8, fullscr=True, gamma=None, gammaErrorPolicy='raise', infoMsg=UNKNOWN, lms=UNKNOWN, monitor=<psychopy.monitors.calibTools.Monitor object at 0x00000149B363A410>, multiSample=False, name='window1', numSamples=2, pos=[np.float64(0.0), np.float64(0.0)], screen=0, size=array([1920, 1080]), stencilBits=0, stereo=False, title='PsychoPy', units='height', useFBO=True, useRetina=False, viewOri=0.0, viewPos=None, viewScale=None, waitBlanking=True, winType='pyglet')
+12.0383 	EXP 	window1: backgroundImage = ''
+12.0383 	EXP 	window1: backgroundFit = 'none'
+12.5164 	EXP 	window1: Attempting to measure frame rate of screen (0) ...
+12.5165 	EXP 	window1: recordFrameIntervals = False
+12.6915 	EXP 	window1: recordFrameIntervals = True
+12.8752 	EXP 	Screen (0) actual frame rate measured at 59.91Hz
+12.8753 	EXP 	window1: recordFrameIntervals = False
+12.9668 	INFO 	keyboard.Keyboard is using ptb backend.
+12.9670 	INFO 	keyboard.Keyboard is using ptb backend.
+12.9670 	EXP 	delay discounting 6.0: status = STARTED
+12.9716 	EXP 	Created Fixation = ShapeStim(__class__=<class 'psychopy.visual.shape.ShapeStim'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace='rgb', contrast=None, depth=0.0, draggable=False, fillColor=array([1, 1, 1]), fillColorSpace='rgb', fillRGB=array([1, 1, 1]), interpolate=True, lineColor=array([1., 1., 1.]), lineColorSpace='rgb', lineRGB=array([1, 1, 1]), lineWidth=1.0, name='Fixation', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([0.05, 0.05]), units='height', vertices=ndarray(...), win=Window(...), windingRule=None)
+13.0007 	EXP 	Created text = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=0.05, italic=False, languageStyle='LTR', name='text', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+0.0140 	EXP 	Imported C:/Users/SHREYANSHONI NANDI/Downloads/PsychoPy/delay discounting 6.0/conditions file 6.0.csv as conditions, 100 conditions, 3 params
+0.0153 	EXP 	New trial (rep=0, index=0): <Trial 0 (0 in rep 0) data={'reward_today': '£3', 'future_reward': '£4', 'delay': np.int64(60), 'thisN': 0, 'thisTrialN': 0, 'thisRepN': 0}>
+0.0609 	EXP 	text: height = np.float64(0.05)
+0.0609 	EXP 	text: height = np.float64(0.05)
+0.0609 	EXP 	text: height = np.float64(0.05)
+0.0609 	EXP 	text: text = 'GBP £3 today  or £4 after 60 days '
+0.0609 	EXP 	Fixation: autoDraw = True
+1.0079 	INFO 	Keyboard events cleared
+1.0077 	EXP 	text: autoDraw = True
+1.0743 	EXP 	Fixation: autoDraw = False
+2.2695 	EXP 	Device response: <KeyPress from None: t=2.249324999982491, value=t, duration=None>
+2.2700 	EXP 	New trial (rep=0, index=1): <Trial 1 (1 in rep 0) data={'reward_today': '£10', 'future_reward': '£11', 'delay': np.int64(30), 'thisN': 1, 'thisTrialN': 1, 'thisRepN': 0}>
+2.2799 	DATA 	Keypress: t
+2.2817 	EXP 	Fixation: autoDraw = False
+2.2817 	EXP 	text: autoDraw = False
+2.2817 	EXP 	text: height = np.float64(0.05)
+2.2817 	EXP 	text: height = np.float64(0.05)
+2.2817 	EXP 	text: height = np.float64(0.05)
+2.2817 	EXP 	text: text = 'GBP £10 today  or £11 after 30 days '
+2.2817 	EXP 	Fixation: autoDraw = True
+2.4081 	EXP 	Device response: <KeyPress from None: t=2.249324999982491, value=t, duration=0.15571590000763535>
+3.2745 	INFO 	Keyboard events cleared
+3.2743 	EXP 	text: autoDraw = True
+3.2910 	EXP 	Fixation: autoDraw = False
+4.2251 	EXP 	Device response: <KeyPress from None: t=4.219545499887317, value=t, duration=None>
+4.2258 	EXP 	New trial (rep=0, index=2): <Trial 2 (2 in rep 0) data={'reward_today': '£80', 'future_reward': '£90', 'delay': np.int64(120), 'thisN': 2, 'thisTrialN': 2, 'thisRepN': 0}>
+4.2383 	DATA 	Keypress: t
+4.2409 	EXP 	Fixation: autoDraw = False
+4.2409 	EXP 	text: autoDraw = False
+4.2409 	EXP 	text: height = np.float64(0.05)
+4.2409 	EXP 	text: height = np.float64(0.05)
+4.2409 	EXP 	text: height = np.float64(0.05)
+4.2409 	EXP 	text: text = 'GBP £80 today  or £90 after 120 days '
+4.2409 	EXP 	Fixation: autoDraw = True
+4.4082 	EXP 	Device response: <KeyPress from None: t=4.219545499887317, value=t, duration=0.17327280016615987>
+5.2411 	INFO 	Keyboard events cleared
+5.2409 	EXP 	Fixation: autoDraw = False
+5.2409 	EXP 	text: autoDraw = True
+6.1916 	EXP 	Device response: <KeyPress from None: t=6.183302300050855, value=t, duration=None>
+6.1920 	EXP 	New trial (rep=0, index=3): <Trial 3 (3 in rep 0) data={'reward_today': '£70', 'future_reward': '£100', 'delay': np.int64(365), 'thisN': 3, 'thisTrialN': 3, 'thisRepN': 0}>
+6.2039 	DATA 	Keypress: t
+6.2078 	EXP 	Fixation: autoDraw = False
+6.2078 	EXP 	text: autoDraw = False
+6.2078 	EXP 	text: height = np.float64(0.05)
+6.2078 	EXP 	text: height = np.float64(0.05)
+6.2078 	EXP 	text: height = np.float64(0.05)
+6.2078 	EXP 	text: text = 'GBP £70 today  or £100 after 365 days '
+6.2078 	EXP 	Fixation: autoDraw = True
+6.3247 	EXP 	Device response: <KeyPress from None: t=6.183302300050855, value=t, duration=0.13958169985562563>
+7.2080 	INFO 	Keyboard events cleared
+7.2078 	EXP 	Fixation: autoDraw = False
+7.2078 	EXP 	text: autoDraw = True
+8.3086 	EXP 	Device response: <KeyPress from None: t=8.300000400049612, value=t, duration=None>
+8.3090 	EXP 	New trial (rep=0, index=4): <Trial 4 (4 in rep 0) data={'reward_today': '£20', 'future_reward': '£30', 'delay': np.int64(210), 'thisN': 4, 'thisTrialN': 4, 'thisRepN': 0}>
+8.3167 	DATA 	Keypress: t
+8.3246 	EXP 	Fixation: autoDraw = False
+8.3246 	EXP 	text: autoDraw = False
+8.3246 	EXP 	text: height = np.float64(0.05)
+8.3246 	EXP 	text: height = np.float64(0.05)
+8.3246 	EXP 	text: height = np.float64(0.05)
+8.3246 	EXP 	text: text = 'GBP £20 today  or £30 after 210 days '
+8.3246 	EXP 	Fixation: autoDraw = True
+8.4251 	EXP 	Device response: <KeyPress from None: t=8.300000400049612, value=t, duration=0.10860009980387986>
+9.3082 	INFO 	Keyboard events cleared
+9.3080 	EXP 	text: autoDraw = True
+9.3242 	EXP 	Fixation: autoDraw = False
+9.9917 	EXP 	Device response: <KeyPress from None: t=9.987649400020018, value=t, duration=None>
+9.9921 	EXP 	New trial (rep=0, index=5): <Trial 5 (5 in rep 0) data={'reward_today': '£100', 'future_reward': '£110', 'delay': np.int64(30), 'thisN': 5, 'thisTrialN': 5, 'thisRepN': 0}>
+9.9996 	DATA 	Keypress: t
+10.0076 	EXP 	Fixation: autoDraw = False
+10.0076 	EXP 	text: autoDraw = False
+10.0076 	EXP 	text: height = np.float64(0.05)
+10.0076 	EXP 	text: height = np.float64(0.05)
+10.0076 	EXP 	text: height = np.float64(0.05)
+10.0076 	EXP 	text: text = 'GBP £100 today  or £110 after 30 days '
+10.0076 	EXP 	Fixation: autoDraw = True
+10.1249 	EXP 	Device response: <KeyPress from None: t=9.987649400020018, value=t, duration=0.12902470002882183>
+10.9915 	INFO 	Keyboard events cleared
+10.9914 	EXP 	text: autoDraw = True
+11.0081 	EXP 	Fixation: autoDraw = False
+11.7586 	EXP 	Device response: <KeyPress from None: t=11.74988429993391, value=t, duration=None>
+11.7592 	EXP 	New trial (rep=0, index=6): <Trial 6 (6 in rep 0) data={'reward_today': '£200', 'future_reward': '£400', 'delay': np.int64(730), 'thisN': 6, 'thisTrialN': 6, 'thisRepN': 0}>
+11.7673 	DATA 	Keypress: t
+11.7743 	EXP 	Fixation: autoDraw = False
+11.7743 	EXP 	text: autoDraw = False
+11.7743 	EXP 	text: height = np.float64(0.05)
+11.7743 	EXP 	text: height = np.float64(0.05)
+11.7743 	EXP 	text: height = np.float64(0.05)
+11.7743 	EXP 	text: text = 'GBP £200 today  or £400 after 730 days '
+11.7743 	EXP 	Fixation: autoDraw = True
+11.9247 	EXP 	Device response: <KeyPress from None: t=11.74988429993391, value=t, duration=0.1717402001377195>
+12.7580 	INFO 	Keyboard events cleared
+12.7578 	EXP 	text: autoDraw = True
+12.7747 	EXP 	Fixation: autoDraw = False
+14.5445 	DATA 	Keypress: l
+14.5585 	EXP 	Device response: <KeyPress from None: t=14.543738599866629, value=l, duration=None>
+14.5589 	EXP 	New trial (rep=0, index=7): <Trial 7 (7 in rep 0) data={'reward_today': '£120', 'future_reward': '£130', 'delay': np.int64(60), 'thisN': 7, 'thisTrialN': 7, 'thisRepN': 0}>
+14.5741 	EXP 	Fixation: autoDraw = False
+14.5741 	EXP 	text: autoDraw = False
+14.5741 	EXP 	text: height = np.float64(0.05)
+14.5741 	EXP 	text: height = np.float64(0.05)
+14.5741 	EXP 	text: height = np.float64(0.05)
+14.5741 	EXP 	text: text = 'GBP £120 today  or £130 after 60 days '
+14.5741 	EXP 	Fixation: autoDraw = True
+14.6583 	EXP 	Device response: <KeyPress from None: t=14.543738599866629, value=l, duration=0.1026215001475066>
+15.5584 	INFO 	Keyboard events cleared
+15.5582 	EXP 	text: autoDraw = True
+15.5746 	EXP 	Fixation: autoDraw = False
+16.6250 	EXP 	Device response: <KeyPress from None: t=16.614760600030422, value=t, duration=None>
+16.6254 	EXP 	New trial (rep=0, index=8): <Trial 8 (8 in rep 0) data={'reward_today': '£5', 'future_reward': '£6', 'delay': np.int64(30), 'thisN': 8, 'thisTrialN': 8, 'thisRepN': 0}>
+16.6334 	DATA 	Keypress: t
+16.6413 	EXP 	Fixation: autoDraw = False
+16.6413 	EXP 	text: autoDraw = False
+16.6413 	EXP 	text: height = np.float64(0.05)
+16.6413 	EXP 	text: height = np.float64(0.05)
+16.6413 	EXP 	text: height = np.float64(0.05)
+16.6413 	EXP 	text: text = 'GBP £5 today  or £6 after 30 days '
+16.6413 	EXP 	Fixation: autoDraw = True
+16.7919 	EXP 	Device response: <KeyPress from None: t=16.614760600030422, value=t, duration=0.16962970001623034>
+17.6248 	INFO 	Keyboard events cleared
+17.6247 	EXP 	text: autoDraw = True
+17.6414 	EXP 	Fixation: autoDraw = False
+18.2926 	EXP 	Device response: <KeyPress from None: t=18.282629600027576, value=t, duration=None>
+18.2933 	EXP 	New trial (rep=0, index=9): <Trial 9 (9 in rep 0) data={'reward_today': '£500', 'future_reward': '£2000', 'delay': np.int64(3650), 'thisN': 9, 'thisTrialN': 9, 'thisRepN': 0}>
+18.3014 	DATA 	Keypress: t
+18.3081 	EXP 	Fixation: autoDraw = False
+18.3081 	EXP 	text: autoDraw = False
+18.3081 	EXP 	text: height = np.float64(0.05)
+18.3081 	EXP 	text: height = np.float64(0.05)
+18.3081 	EXP 	text: height = np.float64(0.05)
+18.3081 	EXP 	text: text = 'GBP £500 today  or £2000 after 3650 days '
+18.3081 	EXP 	Fixation: autoDraw = True
+18.4418 	EXP 	Device response: <KeyPress from None: t=18.282629600027576, value=t, duration=0.15705659985542297>
+19.3081 	INFO 	Keyboard events cleared
+19.3080 	EXP 	Fixation: autoDraw = False
+19.3080 	EXP 	text: autoDraw = True
+22.2251 	EXP 	Device response: <KeyPress from None: t=22.21309609990567, value=l, duration=None>
+22.2255 	EXP 	New trial (rep=0, index=10): <Trial 10 (10 in rep 0) data={'reward_today': '£80', 'future_reward': '£160', 'delay': np.int64(1095), 'thisN': 10, 'thisTrialN': 10, 'thisRepN': 0}>
+22.2323 	DATA 	Keypress: l
+22.2415 	EXP 	Fixation: autoDraw = False
+22.2415 	EXP 	text: autoDraw = False
+22.2415 	EXP 	text: height = np.float64(0.05)
+22.2415 	EXP 	text: height = np.float64(0.05)
+22.2415 	EXP 	text: height = np.float64(0.05)
+22.2415 	EXP 	text: text = 'GBP £80 today  or £160 after 1095 days '
+22.2415 	EXP 	Fixation: autoDraw = True
+22.3421 	EXP 	Device response: <KeyPress from None: t=22.21309609990567, value=l, duration=0.11981449997983873>
+23.2249 	INFO 	Keyboard events cleared
+23.2248 	EXP 	text: autoDraw = True
+23.2415 	EXP 	Fixation: autoDraw = False
+23.9254 	EXP 	Device response: <KeyPress from None: t=23.913210900034755, value=t, duration=None>
+23.9258 	EXP 	New trial (rep=0, index=11): <Trial 11 (11 in rep 0) data={'reward_today': '£20', 'future_reward': '£30', 'delay': np.int64(210), 'thisN': 11, 'thisTrialN': 11, 'thisRepN': 0}>
+23.9325 	DATA 	Keypress: t
+23.9417 	EXP 	Fixation: autoDraw = False
+23.9417 	EXP 	text: autoDraw = False
+23.9417 	EXP 	text: height = np.float64(0.05)
+23.9417 	EXP 	text: height = np.float64(0.05)
+23.9417 	EXP 	text: height = np.float64(0.05)
+23.9417 	EXP 	text: text = 'GBP £20 today  or £30 after 210 days '
+23.9417 	EXP 	Fixation: autoDraw = True
+24.0585 	EXP 	Device response: <KeyPress from None: t=23.913210900034755, value=t, duration=0.1395051998551935>
+24.9251 	INFO 	Keyboard events cleared
+24.9249 	EXP 	text: autoDraw = True
+24.9415 	EXP 	Fixation: autoDraw = False
+26.0255 	EXP 	Device response: <KeyPress from None: t=26.01626669988036, value=t, duration=None>
+26.0260 	EXP 	New trial (rep=0, index=12): <Trial 12 (12 in rep 0) data={'reward_today': '£50', 'future_reward': '£500', 'delay': np.int64(3650), 'thisN': 12, 'thisTrialN': 12, 'thisRepN': 0}>
+26.0347 	DATA 	Keypress: t
+26.0415 	EXP 	Fixation: autoDraw = False
+26.0415 	EXP 	text: autoDraw = False
+26.0415 	EXP 	text: height = np.float64(0.05)
+26.0415 	EXP 	text: height = np.float64(0.05)
+26.0415 	EXP 	text: height = np.float64(0.05)
+26.0415 	EXP 	text: text = 'GBP £50 today  or £500 after 3650 days '
+26.0415 	EXP 	Fixation: autoDraw = True
+26.1261 	EXP 	Device response: <KeyPress from None: t=26.01626669988036, value=t, duration=0.09172360016964376>
+27.0253 	INFO 	Keyboard events cleared
+27.0252 	EXP 	text: autoDraw = True
+27.0415 	EXP 	Fixation: autoDraw = False
+29.7087 	EXP 	Device response: <KeyPress from None: t=29.69824089994654, value=l, duration=None>
+29.7092 	EXP 	New trial (rep=0, index=13): <Trial 13 (13 in rep 0) data={'reward_today': '£200', 'future_reward': '£400', 'delay': np.int64(730), 'thisN': 13, 'thisTrialN': 13, 'thisRepN': 0}>
+29.7171 	DATA 	Keypress: l
+29.7247 	EXP 	Fixation: autoDraw = False
+29.7247 	EXP 	text: autoDraw = False
+29.7247 	EXP 	text: height = np.float64(0.05)
+29.7247 	EXP 	text: height = np.float64(0.05)
+29.7247 	EXP 	text: height = np.float64(0.05)
+29.7247 	EXP 	text: text = 'GBP £200 today  or £400 after 730 days '
+29.7247 	EXP 	Fixation: autoDraw = True
+29.8090 	EXP 	Device response: <KeyPress from None: t=29.69824089994654, value=l, duration=0.10194259998388588>
+30.7085 	INFO 	Keyboard events cleared
+30.7083 	EXP 	text: autoDraw = True
+30.7247 	EXP 	Fixation: autoDraw = False
+34.7589 	EXP 	Device response: <KeyPress from None: t=34.7475725999102, value=l, duration=None>
+34.7593 	EXP 	New trial (rep=0, index=14): <Trial 14 (14 in rep 0) data={'reward_today': '£80', 'future_reward': '£120', 'delay': np.int64(365), 'thisN': 14, 'thisTrialN': 14, 'thisRepN': 0}>
+34.7676 	DATA 	Keypress: l
+34.7750 	EXP 	Fixation: autoDraw = False
+34.7750 	EXP 	text: autoDraw = False
+34.7750 	EXP 	text: height = np.float64(0.05)
+34.7750 	EXP 	text: height = np.float64(0.05)
+34.7750 	EXP 	text: height = np.float64(0.05)
+34.7750 	EXP 	text: text = 'GBP £80 today  or £120 after 365 days '
+34.7750 	EXP 	Fixation: autoDraw = True
+34.9088 	EXP 	Device response: <KeyPress from None: t=34.7475725999102, value=l, duration=0.1557038000319153>
+35.7587 	INFO 	Keyboard events cleared
+35.7585 	EXP 	text: autoDraw = True
+35.7749 	EXP 	Fixation: autoDraw = False
+38.3588 	EXP 	Device response: <KeyPress from None: t=38.344900799915195, value=l, duration=None>
+38.3592 	EXP 	New trial (rep=0, index=15): <Trial 15 (15 in rep 0) data={'reward_today': '£1000', 'future_reward': '£1100', 'delay': np.int64(90), 'thisN': 15, 'thisTrialN': 15, 'thisRepN': 0}>
+38.3681 	DATA 	Keypress: l
+38.3749 	EXP 	Fixation: autoDraw = False
+38.3749 	EXP 	text: autoDraw = False
+38.3749 	EXP 	text: height = np.float64(0.05)
+38.3749 	EXP 	text: height = np.float64(0.05)
+38.3749 	EXP 	text: height = np.float64(0.05)
+38.3749 	EXP 	text: text = 'GBP £1000 today  or £1100 after 90 days '
+38.3749 	EXP 	Fixation: autoDraw = True
+38.4754 	EXP 	Device response: <KeyPress from None: t=38.344900799915195, value=l, duration=0.12387250014580786>
+39.3584 	INFO 	Keyboard events cleared
+39.3583 	EXP 	text: autoDraw = True
+39.3748 	EXP 	Fixation: autoDraw = False
+40.6589 	EXP 	Device response: <KeyPress from None: t=40.651301299920306, value=t, duration=None>
+40.6593 	EXP 	New trial (rep=0, index=16): <Trial 16 (16 in rep 0) data={'reward_today': '£250', 'future_reward': '£500', 'delay': np.int64(1095), 'thisN': 16, 'thisTrialN': 16, 'thisRepN': 0}>
+40.6658 	DATA 	Keypress: t
+40.6752 	EXP 	Fixation: autoDraw = False
+40.6752 	EXP 	text: autoDraw = False
+40.6752 	EXP 	text: height = np.float64(0.05)
+40.6752 	EXP 	text: height = np.float64(0.05)
+40.6752 	EXP 	text: height = np.float64(0.05)
+40.6752 	EXP 	text: text = 'GBP £250 today  or £500 after 1095 days '
+40.6752 	EXP 	Fixation: autoDraw = True
+40.8256 	EXP 	Device response: <KeyPress from None: t=40.651301299920306, value=t, duration=0.15754520008340478>
+41.6588 	INFO 	Keyboard events cleared
+41.6586 	EXP 	text: autoDraw = True
+41.6752 	EXP 	Fixation: autoDraw = False
+43.1423 	EXP 	Device response: <KeyPress from None: t=43.13097429997288, value=l, duration=None>
+43.1429 	EXP 	New trial (rep=0, index=17): <Trial 17 (17 in rep 0) data={'reward_today': '£200', 'future_reward': '£300', 'delay': np.int64(365), 'thisN': 17, 'thisTrialN': 17, 'thisRepN': 0}>
+43.1518 	DATA 	Keypress: l
+43.1582 	EXP 	Fixation: autoDraw = False
+43.1582 	EXP 	text: autoDraw = False
+43.1582 	EXP 	text: height = np.float64(0.05)
+43.1582 	EXP 	text: height = np.float64(0.05)
+43.1582 	EXP 	text: height = np.float64(0.05)
+43.1582 	EXP 	text: text = 'GBP £200 today  or £300 after 365 days '
+43.1582 	EXP 	Fixation: autoDraw = True
+43.2422 	EXP 	Device response: <KeyPress from None: t=43.13097429997288, value=l, duration=0.09561560000292957>
+44.1586 	INFO 	Keyboard events cleared
+44.1584 	EXP 	Fixation: autoDraw = False
+44.1584 	EXP 	text: autoDraw = True
+45.2438 	DATA 	Keypress: t
+45.2590 	EXP 	Device response: <KeyPress from None: t=45.24189840001054, value=t, duration=None>
+45.2595 	EXP 	New trial (rep=0, index=18): <Trial 18 (18 in rep 0) data={'reward_today': '£300', 'future_reward': '£1000', 'delay': np.int64(2920), 'thisN': 18, 'thisTrialN': 18, 'thisRepN': 0}>
+45.2750 	EXP 	Fixation: autoDraw = False
+45.2750 	EXP 	text: autoDraw = False
+45.2750 	EXP 	text: height = np.float64(0.05)
+45.2750 	EXP 	text: height = np.float64(0.05)
+45.2750 	EXP 	text: height = np.float64(0.05)
+45.2750 	EXP 	text: text = 'GBP £300 today  or £1000 after 2920 days '
+45.2750 	EXP 	Fixation: autoDraw = True
+45.4096 	EXP 	Device response: <KeyPress from None: t=45.24189840001054, value=t, duration=0.1666703000664711>
+46.2754 	INFO 	Keyboard events cleared
+46.2752 	EXP 	Fixation: autoDraw = False
+46.2752 	EXP 	text: autoDraw = True
+47.7257 	EXP 	Device response: <KeyPress from None: t=47.715920199872926, value=l, duration=None>
+47.7261 	EXP 	New trial (rep=0, index=19): <Trial 19 (19 in rep 0) data={'reward_today': '£12', 'future_reward': '£20', 'delay': np.int64(270), 'thisN': 19, 'thisTrialN': 19, 'thisRepN': 0}>
+47.7323 	DATA 	Keypress: l
+47.7420 	EXP 	Fixation: autoDraw = False
+47.7420 	EXP 	text: autoDraw = False
+47.7420 	EXP 	text: height = np.float64(0.05)
+47.7420 	EXP 	text: height = np.float64(0.05)
+47.7420 	EXP 	text: height = np.float64(0.05)
+47.7420 	EXP 	text: text = 'GBP £12 today  or £20 after 270 days '
+47.7420 	EXP 	Fixation: autoDraw = True
+47.8257 	EXP 	Device response: <KeyPress from None: t=47.715920199872926, value=l, duration=0.09727350017055869>
+48.7913 	INFO 	Keyboard events cleared
+48.7912 	EXP 	text: autoDraw = True
+48.7936 	EXP 	Fixation: autoDraw = False
+49.3756 	EXP 	Device response: <KeyPress from None: t=49.36069229990244, value=t, duration=None>
+49.3761 	EXP 	New trial (rep=0, index=20): <Trial 20 (20 in rep 0) data={'reward_today': '£200', 'future_reward': '£250', 'delay': np.int64(180), 'thisN': 20, 'thisTrialN': 20, 'thisRepN': 0}>
+49.3843 	DATA 	Keypress: t
+49.3922 	EXP 	Fixation: autoDraw = False
+49.3922 	EXP 	text: autoDraw = False
+49.3922 	EXP 	text: height = np.float64(0.05)
+49.3922 	EXP 	text: height = np.float64(0.05)
+49.3922 	EXP 	text: height = np.float64(0.05)
+49.3922 	EXP 	text: text = 'GBP £200 today  or £250 after 180 days '
+49.3922 	EXP 	Fixation: autoDraw = True
+49.5926 	EXP 	Device response: <KeyPress from None: t=49.36069229990244, value=t, duration=0.2267920000012964>
+50.3752 	INFO 	Keyboard events cleared
+50.3751 	EXP 	text: autoDraw = True
+50.3920 	EXP 	Fixation: autoDraw = False
+51.5260 	EXP 	Device response: <KeyPress from None: t=51.525461700046435, value=t, duration=None>
+51.5264 	EXP 	New trial (rep=0, index=21): <Trial 21 (21 in rep 0) data={'reward_today': '£130', 'future_reward': '£150', 'delay': np.int64(150), 'thisN': 21, 'thisTrialN': 21, 'thisRepN': 0}>
+51.5347 	DATA 	Keypress: t
+51.5419 	EXP 	Fixation: autoDraw = False
+51.5419 	EXP 	text: autoDraw = False
+51.5419 	EXP 	text: height = np.float64(0.05)
+51.5419 	EXP 	text: height = np.float64(0.05)
+51.5419 	EXP 	text: height = np.float64(0.05)
+51.5419 	EXP 	text: text = 'GBP £130 today  or £150 after 150 days '
+51.5419 	EXP 	Fixation: autoDraw = True
+51.7425 	EXP 	Device response: <KeyPress from None: t=51.525461700046435, value=t, duration=0.20374409994110465>
+52.5421 	INFO 	Keyboard events cleared
+52.5419 	EXP 	Fixation: autoDraw = False
+52.5419 	EXP 	text: autoDraw = True
+53.8590 	EXP 	Device response: <KeyPress from None: t=53.85654930002056, value=t, duration=None>
+53.8594 	EXP 	New trial (rep=0, index=22): <Trial 22 (22 in rep 0) data={'reward_today': '£10', 'future_reward': '£100', 'delay': np.int64(1825), 'thisN': 22, 'thisTrialN': 22, 'thisRepN': 0}>
+53.8671 	DATA 	Keypress: t
+53.8751 	EXP 	Fixation: autoDraw = False
+53.8751 	EXP 	text: autoDraw = False
+53.8751 	EXP 	text: height = np.float64(0.05)
+53.8751 	EXP 	text: height = np.float64(0.05)
+53.8751 	EXP 	text: height = np.float64(0.05)
+53.8751 	EXP 	text: text = 'GBP £10 today  or £100 after 1825 days '
+53.8751 	EXP 	Fixation: autoDraw = True
+54.0923 	EXP 	Device response: <KeyPress from None: t=53.85654930002056, value=t, duration=0.22649069991894066>
+54.8587 	INFO 	Keyboard events cleared
+54.8585 	EXP 	text: autoDraw = True
+54.8750 	EXP 	Fixation: autoDraw = False
+56.4258 	EXP 	Device response: <KeyPress from None: t=56.41518700006418, value=l, duration=None>
+56.4262 	EXP 	New trial (rep=0, index=23): <Trial 23 (23 in rep 0) data={'reward_today': '£500', 'future_reward': '£1000', 'delay': np.int64(1095), 'thisN': 23, 'thisTrialN': 23, 'thisRepN': 0}>
+56.4341 	DATA 	Keypress: l
+56.4423 	EXP 	Fixation: autoDraw = False
+56.4423 	EXP 	text: autoDraw = False
+56.4423 	EXP 	text: height = np.float64(0.05)
+56.4423 	EXP 	text: height = np.float64(0.05)
+56.4423 	EXP 	text: height = np.float64(0.05)
+56.4423 	EXP 	text: text = 'GBP £500 today  or £1000 after 1095 days '
+56.4423 	EXP 	Fixation: autoDraw = True
+56.5256 	EXP 	Device response: <KeyPress from None: t=56.41518700006418, value=l, duration=0.10225449991412461>
+57.4252 	INFO 	Keyboard events cleared
+57.4251 	EXP 	text: autoDraw = True
+57.4420 	EXP 	Fixation: autoDraw = False
+58.8925 	EXP 	Device response: <KeyPress from None: t=58.88741540000774, value=t, duration=None>
+58.8930 	EXP 	New trial (rep=0, index=24): <Trial 24 (24 in rep 0) data={'reward_today': '£120', 'future_reward': '£150', 'delay': np.int64(210), 'thisN': 24, 'thisTrialN': 24, 'thisRepN': 0}>
+58.9008 	DATA 	Keypress: t
+58.9087 	EXP 	Fixation: autoDraw = False
+58.9087 	EXP 	text: autoDraw = False
+58.9087 	EXP 	text: height = np.float64(0.05)
+58.9087 	EXP 	text: height = np.float64(0.05)
+58.9087 	EXP 	text: height = np.float64(0.05)
+58.9087 	EXP 	text: text = 'GBP £120 today  or £150 after 210 days '
+58.9087 	EXP 	Fixation: autoDraw = True
+59.1255 	EXP 	Device response: <KeyPress from None: t=58.88741540000774, value=t, duration=0.23608139995485544>
+59.8923 	INFO 	Keyboard events cleared
+59.8921 	EXP 	text: autoDraw = True
+59.9089 	EXP 	Fixation: autoDraw = False
+60.8928 	EXP 	Device response: <KeyPress from None: t=60.88124440005049, value=t, duration=None>
+60.8933 	EXP 	New trial (rep=0, index=25): <Trial 25 (25 in rep 0) data={'reward_today': '£180', 'future_reward': '£250', 'delay': np.int64(365), 'thisN': 25, 'thisTrialN': 25, 'thisRepN': 0}>
+60.9004 	DATA 	Keypress: t
+60.9088 	EXP 	Fixation: autoDraw = False
+60.9088 	EXP 	text: autoDraw = False
+60.9088 	EXP 	text: height = np.float64(0.05)
+60.9088 	EXP 	text: height = np.float64(0.05)
+60.9088 	EXP 	text: height = np.float64(0.05)
+60.9088 	EXP 	text: text = 'GBP £180 today  or £250 after 365 days '
+60.9088 	EXP 	Fixation: autoDraw = True
+61.0927 	EXP 	Device response: <KeyPress from None: t=60.88124440005049, value=t, duration=0.20403469982557>
+61.9087 	INFO 	Keyboard events cleared
+61.9085 	EXP 	Fixation: autoDraw = False
+61.9085 	EXP 	text: autoDraw = True
+64.5258 	EXP 	Device response: <KeyPress from None: t=64.52285399986431, value=l, duration=None>
+64.5263 	EXP 	New trial (rep=0, index=26): <Trial 26 (26 in rep 0) data={'reward_today': '£80', 'future_reward': '£90', 'delay': np.int64(120), 'thisN': 26, 'thisTrialN': 26, 'thisRepN': 0}>
+64.5339 	DATA 	Keypress: l
+64.5420 	EXP 	Fixation: autoDraw = False
+64.5420 	EXP 	text: autoDraw = False
+64.5420 	EXP 	text: height = np.float64(0.05)
+64.5420 	EXP 	text: height = np.float64(0.05)
+64.5420 	EXP 	text: height = np.float64(0.05)
+64.5420 	EXP 	text: text = 'GBP £80 today  or £90 after 120 days '
+64.5420 	EXP 	Fixation: autoDraw = True
+64.6261 	EXP 	Device response: <KeyPress from None: t=64.52285399986431, value=l, duration=0.09166720020584762>
+65.5258 	INFO 	Keyboard events cleared
+65.5256 	EXP 	text: autoDraw = True
+65.5423 	EXP 	Fixation: autoDraw = False
+66.6260 	EXP 	Device response: <KeyPress from None: t=66.61129039991647, value=t, duration=None>
+66.6265 	EXP 	New trial (rep=0, index=27): <Trial 27 (27 in rep 0) data={'reward_today': '£90', 'future_reward': '£135', 'delay': np.int64(365), 'thisN': 27, 'thisTrialN': 27, 'thisRepN': 0}>
+66.6329 	DATA 	Keypress: t
+66.6422 	EXP 	Fixation: autoDraw = False
+66.6422 	EXP 	text: autoDraw = False
+66.6422 	EXP 	text: height = np.float64(0.05)
+66.6422 	EXP 	text: height = np.float64(0.05)
+66.6422 	EXP 	text: height = np.float64(0.05)
+66.6422 	EXP 	text: text = 'GBP £90 today  or £135 after 365 days '
+66.6422 	EXP 	Fixation: autoDraw = True
+66.8260 	EXP 	Device response: <KeyPress from None: t=66.61129039991647, value=t, duration=0.20542460004799068>
+67.6255 	INFO 	Keyboard events cleared
+67.6254 	EXP 	text: autoDraw = True
+67.6423 	EXP 	Fixation: autoDraw = False
+68.1100 	EXP 	Device response: <KeyPress from None: t=68.10905690002255, value=t, duration=None>
+68.1103 	EXP 	New trial (rep=0, index=28): <Trial 28 (28 in rep 0) data={'reward_today': '£50', 'future_reward': '£80', 'delay': np.int64(365), 'thisN': 28, 'thisTrialN': 28, 'thisRepN': 0}>
+68.1187 	DATA 	Keypress: t
+68.1254 	EXP 	Fixation: autoDraw = False
+68.1254 	EXP 	text: autoDraw = False
+68.1254 	EXP 	text: height = np.float64(0.05)
+68.1254 	EXP 	text: height = np.float64(0.05)
+68.1254 	EXP 	text: height = np.float64(0.05)
+68.1254 	EXP 	text: text = 'GBP £50 today  or £80 after 365 days '
+68.1254 	EXP 	Fixation: autoDraw = True
+68.3429 	EXP 	Device response: <KeyPress from None: t=68.10905690002255, value=t, duration=0.2239542999304831>
+69.1256 	INFO 	Keyboard events cleared
+69.1254 	EXP 	Fixation: autoDraw = False
+69.1254 	EXP 	text: autoDraw = True
+70.2762 	EXP 	Device response: <KeyPress from None: t=70.26683299988508, value=t, duration=None>
+70.2766 	EXP 	New trial (rep=0, index=29): <Trial 29 (29 in rep 0) data={'reward_today': '£100', 'future_reward': '£250', 'delay': np.int64(730), 'thisN': 29, 'thisTrialN': 29, 'thisRepN': 0}>
+70.2831 	DATA 	Keypress: t
+70.2920 	EXP 	Fixation: autoDraw = False
+70.2920 	EXP 	text: autoDraw = False
+70.2920 	EXP 	text: height = np.float64(0.05)
+70.2920 	EXP 	text: height = np.float64(0.05)
+70.2920 	EXP 	text: height = np.float64(0.05)
+70.2920 	EXP 	text: text = 'GBP £100 today  or £250 after 730 days '
+70.2920 	EXP 	Fixation: autoDraw = True
+70.4603 	EXP 	Device response: <KeyPress from None: t=70.26683299988508, value=t, duration=0.17706690006889403>
+71.2755 	INFO 	Keyboard events cleared
+71.2753 	EXP 	text: autoDraw = True
+71.2920 	EXP 	Fixation: autoDraw = False
+73.5595 	EXP 	Device response: <KeyPress from None: t=73.5455449000001, value=l, duration=None>
+73.5599 	EXP 	New trial (rep=0, index=30): <Trial 30 (30 in rep 0) data={'reward_today': '£100', 'future_reward': '£120', 'delay': np.int64(90), 'thisN': 30, 'thisTrialN': 30, 'thisRepN': 0}>
+73.5679 	DATA 	Keypress: l
+73.5754 	EXP 	Fixation: autoDraw = False
+73.5754 	EXP 	text: autoDraw = False
+73.5754 	EXP 	text: height = np.float64(0.05)
+73.5754 	EXP 	text: height = np.float64(0.05)
+73.5754 	EXP 	text: height = np.float64(0.05)
+73.5754 	EXP 	text: text = 'GBP £100 today  or £120 after 90 days '
+73.5754 	EXP 	Fixation: autoDraw = True
+73.6760 	EXP 	Device response: <KeyPress from None: t=73.5455449000001, value=l, duration=0.11354559985920787>
+74.5595 	INFO 	Keyboard events cleared
+74.5594 	EXP 	text: autoDraw = True
+74.5754 	EXP 	Fixation: autoDraw = False
+75.4260 	EXP 	Device response: <KeyPress from None: t=75.41866989992559, value=t, duration=None>
+75.4264 	EXP 	New trial (rep=0, index=31): <Trial 31 (31 in rep 0) data={'reward_today': '£250', 'future_reward': '£1000', 'delay': np.int64(2555), 'thisN': 31, 'thisTrialN': 31, 'thisRepN': 0}>
+75.4327 	DATA 	Keypress: t
+75.4424 	EXP 	Fixation: autoDraw = False
+75.4424 	EXP 	text: autoDraw = False
+75.4424 	EXP 	text: height = np.float64(0.05)
+75.4424 	EXP 	text: height = np.float64(0.05)
+75.4424 	EXP 	text: height = np.float64(0.05)
+75.4424 	EXP 	text: text = 'GBP £250 today  or £1000 after 2555 days '
+75.4424 	EXP 	Fixation: autoDraw = True
+75.5931 	EXP 	Device response: <KeyPress from None: t=75.41866989992559, value=t, duration=0.16604189993813634>
+76.4259 	INFO 	Keyboard events cleared
+76.4257 	EXP 	text: autoDraw = True
+76.4423 	EXP 	Fixation: autoDraw = False
+78.1929 	EXP 	Device response: <KeyPress from None: t=78.186714499956, value=l, duration=None>
+78.1934 	EXP 	New trial (rep=0, index=32): <Trial 32 (32 in rep 0) data={'reward_today': '£50', 'future_reward': '£60', 'delay': np.int64(90), 'thisN': 32, 'thisTrialN': 32, 'thisRepN': 0}>
+78.2009 	DATA 	Keypress: l
+78.2089 	EXP 	Fixation: autoDraw = False
+78.2089 	EXP 	text: autoDraw = False
+78.2089 	EXP 	text: height = np.float64(0.05)
+78.2089 	EXP 	text: height = np.float64(0.05)
+78.2089 	EXP 	text: height = np.float64(0.05)
+78.2089 	EXP 	text: text = 'GBP £50 today  or £60 after 90 days '
+78.2089 	EXP 	Fixation: autoDraw = True
+78.2928 	EXP 	Device response: <KeyPress from None: t=78.186714499956, value=l, duration=0.10194780002348125>
+79.2094 	INFO 	Keyboard events cleared
+79.2093 	EXP 	Fixation: autoDraw = False
+79.2093 	EXP 	text: autoDraw = True
+79.5094 	EXP 	Device response: <KeyPress from None: t=79.5070428000763, value=t, duration=None>
+79.5099 	EXP 	New trial (rep=0, index=33): <Trial 33 (33 in rep 0) data={'reward_today': '£30', 'future_reward': '£45', 'delay': np.int64(365), 'thisN': 33, 'thisTrialN': 33, 'thisRepN': 0}>
+79.5186 	DATA 	Keypress: t
+79.5255 	EXP 	Fixation: autoDraw = False
+79.5255 	EXP 	text: autoDraw = False
+79.5255 	EXP 	text: height = np.float64(0.05)
+79.5255 	EXP 	text: height = np.float64(0.05)
+79.5255 	EXP 	text: height = np.float64(0.05)
+79.5255 	EXP 	text: text = 'GBP £30 today  or £45 after 365 days '
+79.5255 	EXP 	Fixation: autoDraw = True
+79.7930 	EXP 	Device response: <KeyPress from None: t=79.5070428000763, value=t, duration=0.2793121999129653>
+80.5094 	INFO 	Keyboard events cleared
+80.5092 	EXP 	text: autoDraw = True
+80.5256 	EXP 	Fixation: autoDraw = False
+81.1927 	EXP 	Device response: <KeyPress from None: t=81.18816919997334, value=t, duration=None>
+81.1932 	EXP 	New trial (rep=0, index=34): <Trial 34 (34 in rep 0) data={'reward_today': '£50', 'future_reward': '£70', 'delay': np.int64(300), 'thisN': 34, 'thisTrialN': 34, 'thisRepN': 0}>
+81.2016 	DATA 	Keypress: t
+81.2091 	EXP 	Fixation: autoDraw = False
+81.2091 	EXP 	text: autoDraw = False
+81.2091 	EXP 	text: height = np.float64(0.05)
+81.2091 	EXP 	text: height = np.float64(0.05)
+81.2091 	EXP 	text: height = np.float64(0.05)
+81.2091 	EXP 	text: text = 'GBP £50 today  or £70 after 300 days '
+81.2091 	EXP 	Fixation: autoDraw = True
+81.3932 	EXP 	Device response: <KeyPress from None: t=81.18816919997334, value=t, duration=0.19787260005250573>
+82.1927 	INFO 	Keyboard events cleared
+82.1925 	EXP 	text: autoDraw = True
+82.2091 	EXP 	Fixation: autoDraw = False
+83.6096 	EXP 	Device response: <KeyPress from None: t=83.59824219997972, value=t, duration=None>
+83.6101 	EXP 	New trial (rep=0, index=35): <Trial 35 (35 in rep 0) data={'reward_today': '£15', 'future_reward': '£16', 'delay': np.int64(14), 'thisN': 35, 'thisTrialN': 35, 'thisRepN': 0}>
+83.6178 	DATA 	Keypress: t
+83.6258 	EXP 	Fixation: autoDraw = False
+83.6258 	EXP 	text: autoDraw = False
+83.6258 	EXP 	text: height = np.float64(0.05)
+83.6258 	EXP 	text: height = np.float64(0.05)
+83.6258 	EXP 	text: height = np.float64(0.05)
+83.6258 	EXP 	text: text = 'GBP £15 today  or £16 after 14 days '
+83.6258 	EXP 	Fixation: autoDraw = True
+83.8097 	EXP 	Device response: <KeyPress from None: t=83.59824219997972, value=t, duration=0.19925240008160472>
+84.6095 	INFO 	Keyboard events cleared
+84.6093 	EXP 	text: autoDraw = True
+84.6255 	EXP 	Fixation: autoDraw = False
+85.5446 	DATA 	Keypress: t
+85.5596 	EXP 	Device response: <KeyPress from None: t=85.5417587000411, value=t, duration=None>
+85.5600 	EXP 	New trial (rep=0, index=36): <Trial 36 (36 in rep 0) data={'reward_today': '£3', 'future_reward': '£5', 'delay': np.int64(120), 'thisN': 36, 'thisTrialN': 36, 'thisRepN': 0}>
+85.5758 	EXP 	Fixation: autoDraw = False
+85.5758 	EXP 	text: autoDraw = False
+85.5758 	EXP 	text: height = np.float64(0.05)
+85.5758 	EXP 	text: height = np.float64(0.05)
+85.5758 	EXP 	text: height = np.float64(0.05)
+85.5758 	EXP 	text: text = 'GBP £3 today  or £5 after 120 days '
+85.5758 	EXP 	Fixation: autoDraw = True
+85.7261 	EXP 	Device response: <KeyPress from None: t=85.5417587000411, value=t, duration=0.18267029989510775>
+86.5594 	INFO 	Keyboard events cleared
+86.5592 	EXP 	text: autoDraw = True
+86.5756 	EXP 	Fixation: autoDraw = False
+88.2596 	EXP 	Device response: <KeyPress from None: t=88.25437249988317, value=t, duration=None>
+88.2600 	EXP 	New trial (rep=0, index=37): <Trial 37 (37 in rep 0) data={'reward_today': '£30', 'future_reward': '£35', 'delay': np.int64(90), 'thisN': 37, 'thisTrialN': 37, 'thisRepN': 0}>
+88.2677 	DATA 	Keypress: t
+88.2757 	EXP 	Fixation: autoDraw = False
+88.2757 	EXP 	text: autoDraw = False
+88.2757 	EXP 	text: height = np.float64(0.05)
+88.2757 	EXP 	text: height = np.float64(0.05)
+88.2757 	EXP 	text: height = np.float64(0.05)
+88.2757 	EXP 	text: text = 'GBP £30 today  or £35 after 90 days '
+88.2757 	EXP 	Fixation: autoDraw = True
+88.4763 	EXP 	Device response: <KeyPress from None: t=88.25437249988317, value=t, duration=0.20366780017502606>
+89.2594 	INFO 	Keyboard events cleared
+89.2592 	EXP 	text: autoDraw = True
+89.2755 	EXP 	Fixation: autoDraw = False
+89.9945 	DATA 	Keypress: t
+90.0096 	EXP 	Device response: <KeyPress from None: t=89.99364609993063, value=t, duration=None>
+90.0100 	EXP 	New trial (rep=0, index=38): <Trial 38 (38 in rep 0) data={'reward_today': '£10', 'future_reward': '£15', 'delay': np.int64(180), 'thisN': 38, 'thisTrialN': 38, 'thisRepN': 0}>
+90.0257 	EXP 	Fixation: autoDraw = False
+90.0257 	EXP 	text: autoDraw = False
+90.0257 	EXP 	text: height = np.float64(0.05)
+90.0257 	EXP 	text: height = np.float64(0.05)
+90.0257 	EXP 	text: height = np.float64(0.05)
+90.0257 	EXP 	text: text = 'GBP £10 today  or £15 after 180 days '
+90.0257 	EXP 	Fixation: autoDraw = True
+90.2099 	EXP 	Device response: <KeyPress from None: t=89.99364609993063, value=t, duration=0.21017839992418885>
+91.0093 	INFO 	Keyboard events cleared
+91.0092 	EXP 	text: autoDraw = True
+91.0258 	EXP 	Fixation: autoDraw = False
+91.6597 	EXP 	Device response: <KeyPress from None: t=91.64840399986133, value=t, duration=None>
+91.6601 	EXP 	New trial (rep=0, index=39): <Trial 39 (39 in rep 0) data={'reward_today': '£20', 'future_reward': '£21', 'delay': np.int64(7), 'thisN': 39, 'thisTrialN': 39, 'thisRepN': 0}>
+91.6676 	DATA 	Keypress: t
+91.6760 	EXP 	Fixation: autoDraw = False
+91.6760 	EXP 	text: autoDraw = False
+91.6760 	EXP 	text: height = np.float64(0.05)
+91.6760 	EXP 	text: height = np.float64(0.05)
+91.6760 	EXP 	text: height = np.float64(0.05)
+91.6760 	EXP 	text: text = 'GBP £20 today  or £21 after 7 days '
+91.6760 	EXP 	Fixation: autoDraw = True
+91.8599 	EXP 	Device response: <KeyPress from None: t=91.64840399986133, value=t, duration=0.19757340010255575>
+92.6596 	INFO 	Keyboard events cleared
+92.6594 	EXP 	text: autoDraw = True
+92.6759 	EXP 	Fixation: autoDraw = False
+93.2603 	EXP 	Device response: <KeyPress from None: t=93.25927580008283, value=t, duration=None>
+93.2607 	EXP 	New trial (rep=0, index=40): <Trial 40 (40 in rep 0) data={'reward_today': '£100', 'future_reward': '£150', 'delay': np.int64(180), 'thisN': 40, 'thisTrialN': 40, 'thisRepN': 0}>
+93.2677 	DATA 	Keypress: t
+93.2756 	EXP 	Fixation: autoDraw = False
+93.2756 	EXP 	text: autoDraw = False
+93.2756 	EXP 	text: height = np.float64(0.05)
+93.2756 	EXP 	text: height = np.float64(0.05)
+93.2756 	EXP 	text: height = np.float64(0.05)
+93.2756 	EXP 	text: text = 'GBP £100 today  or £150 after 180 days '
+93.2756 	EXP 	Fixation: autoDraw = True
+93.4432 	EXP 	Device response: <KeyPress from None: t=93.25927580008283, value=t, duration=0.16725949989631772>
+94.2760 	INFO 	Keyboard events cleared
+94.2758 	EXP 	Fixation: autoDraw = False
+94.2758 	EXP 	text: autoDraw = True
+95.2263 	EXP 	Device response: <KeyPress from None: t=95.22226239996962, value=t, duration=None>
+95.2267 	EXP 	New trial (rep=0, index=41): <Trial 41 (41 in rep 0) data={'reward_today': '£200', 'future_reward': '£250', 'delay': np.int64(180), 'thisN': 41, 'thisTrialN': 41, 'thisRepN': 0}>
+95.2350 	DATA 	Keypress: t
+95.2427 	EXP 	Fixation: autoDraw = False
+95.2427 	EXP 	text: autoDraw = False
+95.2427 	EXP 	text: height = np.float64(0.05)
+95.2427 	EXP 	text: height = np.float64(0.05)
+95.2427 	EXP 	text: height = np.float64(0.05)
+95.2427 	EXP 	text: text = 'GBP £200 today  or £250 after 180 days '
+95.2427 	EXP 	Fixation: autoDraw = True
+95.4097 	EXP 	Device response: <KeyPress from None: t=95.22226239996962, value=t, duration=0.1713342999573797>
+96.2258 	INFO 	Keyboard events cleared
+96.2256 	EXP 	text: autoDraw = True
+96.2426 	EXP 	Fixation: autoDraw = False
+97.9598 	EXP 	Device response: <KeyPress from None: t=97.94936029985547, value=t, duration=None>
+97.9602 	EXP 	New trial (rep=0, index=42): <Trial 42 (42 in rep 0) data={'reward_today': '£35', 'future_reward': '£40', 'delay': np.int64(120), 'thisN': 42, 'thisTrialN': 42, 'thisRepN': 0}>
+97.9684 	DATA 	Keypress: t
+97.9757 	EXP 	Fixation: autoDraw = False
+97.9757 	EXP 	text: autoDraw = False
+97.9757 	EXP 	text: height = np.float64(0.05)
+97.9757 	EXP 	text: height = np.float64(0.05)
+97.9757 	EXP 	text: height = np.float64(0.05)
+97.9757 	EXP 	text: text = 'GBP £35 today  or £40 after 120 days '
+97.9757 	EXP 	Fixation: autoDraw = True
+98.1431 	EXP 	Device response: <KeyPress from None: t=97.94936029985547, value=t, duration=0.18927350011654198>
+98.9596 	INFO 	Keyboard events cleared
+98.9595 	EXP 	text: autoDraw = True
+98.9760 	EXP 	Fixation: autoDraw = False
+99.3625 	DATA 	Keypress: t
+99.3766 	EXP 	Device response: <KeyPress from None: t=99.35946429986507, value=t, duration=None>
+99.3772 	EXP 	New trial (rep=0, index=43): <Trial 43 (43 in rep 0) data={'reward_today': '£500', 'future_reward': '£550', 'delay': np.int64(60), 'thisN': 43, 'thisTrialN': 43, 'thisRepN': 0}>
+99.3929 	EXP 	Fixation: autoDraw = False
+99.3929 	EXP 	text: autoDraw = False
+99.3929 	EXP 	text: height = np.float64(0.05)
+99.3929 	EXP 	text: height = np.float64(0.05)
+99.3929 	EXP 	text: height = np.float64(0.05)
+99.3929 	EXP 	text: text = 'GBP £500 today  or £550 after 60 days '
+99.3929 	EXP 	Fixation: autoDraw = True
+99.5935 	EXP 	Device response: <KeyPress from None: t=99.35946429986507, value=t, duration=0.22064600000157952>
+100.3763 	INFO 	Keyboard events cleared
+100.3761 	EXP 	text: autoDraw = True
+100.3927 	EXP 	Fixation: autoDraw = False
+100.9263 	EXP 	Device response: <KeyPress from None: t=100.91242010006681, value=t, duration=None>
+100.9268 	EXP 	New trial (rep=0, index=44): <Trial 44 (44 in rep 0) data={'reward_today': '£9', 'future_reward': '£10', 'delay': np.int64(30), 'thisN': 44, 'thisTrialN': 44, 'thisRepN': 0}>
+100.9341 	DATA 	Keypress: t
+100.9428 	EXP 	Fixation: autoDraw = False
+100.9428 	EXP 	text: autoDraw = False
+100.9428 	EXP 	text: height = np.float64(0.05)
+100.9428 	EXP 	text: height = np.float64(0.05)
+100.9428 	EXP 	text: height = np.float64(0.05)
+100.9428 	EXP 	text: text = 'GBP £9 today  or £10 after 30 days '
+100.9428 	EXP 	Fixation: autoDraw = True
+101.1100 	EXP 	Device response: <KeyPress from None: t=100.91242010006681, value=t, duration=0.1949014998972416>
+101.9262 	INFO 	Keyboard events cleared
+101.9260 	EXP 	text: autoDraw = True
+101.9430 	EXP 	Fixation: autoDraw = False
+102.5267 	EXP 	Device response: <KeyPress from None: t=102.52586449985392, value=t, duration=None>
+102.5270 	EXP 	New trial (rep=0, index=45): <Trial 45 (45 in rep 0) data={'reward_today': '£250', 'future_reward': '£300', 'delay': np.int64(180), 'thisN': 45, 'thisTrialN': 45, 'thisRepN': 0}>
+102.5343 	DATA 	Keypress: t
+102.5429 	EXP 	Fixation: autoDraw = False
+102.5429 	EXP 	text: autoDraw = False
+102.5429 	EXP 	text: height = np.float64(0.05)
+102.5429 	EXP 	text: height = np.float64(0.05)
+102.5429 	EXP 	text: height = np.float64(0.05)
+102.5429 	EXP 	text: text = 'GBP £250 today  or £300 after 180 days '
+102.5429 	EXP 	Fixation: autoDraw = True
+102.7264 	EXP 	Device response: <KeyPress from None: t=102.52586449985392, value=t, duration=0.18884020019322634>
+103.5260 	INFO 	Keyboard events cleared
+103.5258 	EXP 	text: autoDraw = True
+103.5427 	EXP 	Fixation: autoDraw = False
+106.5104 	EXP 	Device response: <KeyPress from None: t=106.49572660005651, value=t, duration=None>
+106.5109 	EXP 	New trial (rep=0, index=46): <Trial 46 (46 in rep 0) data={'reward_today': '£10', 'future_reward': '£15', 'delay': np.int64(180), 'thisN': 46, 'thisTrialN': 46, 'thisRepN': 0}>
+106.5196 	DATA 	Keypress: t
+106.5263 	EXP 	Fixation: autoDraw = False
+106.5263 	EXP 	text: autoDraw = False
+106.5263 	EXP 	text: height = np.float64(0.05)
+106.5263 	EXP 	text: height = np.float64(0.05)
+106.5263 	EXP 	text: height = np.float64(0.05)
+106.5263 	EXP 	text: text = 'GBP £10 today  or £15 after 180 days '
+106.5263 	EXP 	Fixation: autoDraw = True
+106.6933 	EXP 	Device response: <KeyPress from None: t=106.49572660005651, value=t, duration=0.18883190001361072>
+107.5264 	INFO 	Keyboard events cleared
+107.5262 	EXP 	Fixation: autoDraw = False
+107.5262 	EXP 	text: autoDraw = True
+108.2268 	EXP 	Device response: <KeyPress from None: t=108.21897180005908, value=t, duration=None>
+108.2273 	EXP 	New trial (rep=0, index=47): <Trial 47 (47 in rep 0) data={'reward_today': '£40', 'future_reward': '£60', 'delay': np.int64(365), 'thisN': 47, 'thisTrialN': 47, 'thisRepN': 0}>
+108.2353 	DATA 	Keypress: t
+108.2426 	EXP 	Fixation: autoDraw = False
+108.2426 	EXP 	text: autoDraw = False
+108.2426 	EXP 	text: height = np.float64(0.05)
+108.2426 	EXP 	text: height = np.float64(0.05)
+108.2426 	EXP 	text: height = np.float64(0.05)
+108.2426 	EXP 	text: text = 'GBP £40 today  or £60 after 365 days '
+108.2426 	EXP 	Fixation: autoDraw = True
+108.4265 	EXP 	Device response: <KeyPress from None: t=108.21897180005908, value=t, duration=0.198215699987486>
+109.2264 	INFO 	Keyboard events cleared
+109.2262 	EXP 	text: autoDraw = True
+109.2429 	EXP 	Fixation: autoDraw = False
+110.1098 	EXP 	Device response: <KeyPress from None: t=110.10462539992295, value=t, duration=None>
+110.1103 	EXP 	New trial (rep=0, index=48): <Trial 48 (48 in rep 0) data={'reward_today': '£500', 'future_reward': '£750', 'delay': np.int64(365), 'thisN': 48, 'thisTrialN': 48, 'thisRepN': 0}>
+110.1188 	DATA 	Keypress: t
+110.1261 	EXP 	Fixation: autoDraw = False
+110.1261 	EXP 	text: autoDraw = False
+110.1261 	EXP 	text: height = np.float64(0.05)
+110.1261 	EXP 	text: height = np.float64(0.05)
+110.1261 	EXP 	text: height = np.float64(0.05)
+110.1261 	EXP 	text: text = 'GBP £500 today  or £750 after 365 days '
+110.1261 	EXP 	Fixation: autoDraw = True
+110.2935 	EXP 	Device response: <KeyPress from None: t=110.10462539992295, value=t, duration=0.17249909997917712>
+111.1098 	INFO 	Keyboard events cleared
+111.1096 	EXP 	text: autoDraw = True
+111.1262 	EXP 	Fixation: autoDraw = False
+113.8934 	EXP 	Device response: <KeyPress from None: t=113.88170080003329, value=l, duration=None>
+113.8938 	EXP 	New trial (rep=0, index=49): <Trial 49 (49 in rep 0) data={'reward_today': '£500', 'future_reward': '£750', 'delay': np.int64(365), 'thisN': 49, 'thisTrialN': 49, 'thisRepN': 0}>
+113.8954 	DATA 	Keypress: l
+113.9096 	EXP 	Fixation: autoDraw = False
+113.9096 	EXP 	text: autoDraw = False
+113.9096 	EXP 	text: text = 'GBP £500 today  or £750 after 365 days '
+113.9096 	EXP 	Fixation: autoDraw = True
+114.0768 	EXP 	Device response: <KeyPress from None: t=113.88170080003329, value=l, duration=0.19304309994913638>
+114.8931 	INFO 	Keyboard events cleared
+114.8930 	EXP 	text: autoDraw = True
+114.9098 	EXP 	Fixation: autoDraw = False
+117.0767 	EXP 	Device response: <KeyPress from None: t=117.063324799994, value=t, duration=None>
+117.0771 	EXP 	New trial (rep=0, index=50): <Trial 50 (50 in rep 0) data={'reward_today': '£150', 'future_reward': '£200', 'delay': np.int64(240), 'thisN': 50, 'thisTrialN': 50, 'thisRepN': 0}>
+117.0857 	DATA 	Keypress: t
+117.0930 	EXP 	Fixation: autoDraw = False
+117.0930 	EXP 	text: autoDraw = False
+117.0930 	EXP 	text: height = np.float64(0.05)
+117.0930 	EXP 	text: height = np.float64(0.05)
+117.0930 	EXP 	text: height = np.float64(0.05)
+117.0930 	EXP 	text: text = 'GBP £150 today  or £200 after 240 days '
+117.0930 	EXP 	Fixation: autoDraw = True
+117.2766 	EXP 	Device response: <KeyPress from None: t=117.063324799994, value=t, duration=0.20488390000537038>
+118.0764 	INFO 	Keyboard events cleared
+118.0762 	EXP 	text: autoDraw = True
+118.0931 	EXP 	Fixation: autoDraw = False
+118.9267 	EXP 	Device response: <KeyPress from None: t=118.92081509996206, value=t, duration=None>
+118.9272 	EXP 	New trial (rep=0, index=51): <Trial 51 (51 in rep 0) data={'reward_today': '£80', 'future_reward': '£160', 'delay': np.int64(1095), 'thisN': 51, 'thisTrialN': 51, 'thisRepN': 0}>
+118.9348 	DATA 	Keypress: t
+118.9429 	EXP 	Fixation: autoDraw = False
+118.9429 	EXP 	text: autoDraw = False
+118.9429 	EXP 	text: height = np.float64(0.05)
+118.9429 	EXP 	text: height = np.float64(0.05)
+118.9429 	EXP 	text: height = np.float64(0.05)
+118.9429 	EXP 	text: text = 'GBP £80 today  or £160 after 1095 days '
+118.9429 	EXP 	Fixation: autoDraw = True
+119.1101 	EXP 	Device response: <KeyPress from None: t=118.92081509996206, value=t, duration=0.17798339994624257>
+119.9266 	INFO 	Keyboard events cleared
+119.9265 	EXP 	text: autoDraw = True
+119.9430 	EXP 	Fixation: autoDraw = False
+120.7101 	EXP 	Device response: <KeyPress from None: t=120.70571919996291, value=t, duration=None>
+120.7105 	EXP 	New trial (rep=0, index=52): <Trial 52 (52 in rep 0) data={'reward_today': '£4', 'future_reward': '£6', 'delay': np.int64(60), 'thisN': 52, 'thisTrialN': 52, 'thisRepN': 0}>
+120.7176 	DATA 	Keypress: t
+120.7262 	EXP 	Fixation: autoDraw = False
+120.7262 	EXP 	text: autoDraw = False
+120.7262 	EXP 	text: height = np.float64(0.05)
+120.7262 	EXP 	text: height = np.float64(0.05)
+120.7262 	EXP 	text: height = np.float64(0.05)
+120.7262 	EXP 	text: text = 'GBP £4 today  or £6 after 60 days '
+120.7262 	EXP 	Fixation: autoDraw = True
+120.9269 	EXP 	Device response: <KeyPress from None: t=120.70571919996291, value=t, duration=0.2038539000786841>
+121.7099 	INFO 	Keyboard events cleared
+121.7097 	EXP 	text: autoDraw = True
+121.7264 	EXP 	Fixation: autoDraw = False
+122.2765 	EXP 	Device response: <KeyPress from None: t=122.273769200081, value=t, duration=None>
+122.2770 	EXP 	New trial (rep=0, index=53): <Trial 53 (53 in rep 0) data={'reward_today': '£1', 'future_reward': '£2', 'delay': np.int64(180), 'thisN': 53, 'thisTrialN': 53, 'thisRepN': 0}>
+122.2847 	DATA 	Keypress: t
+122.2931 	EXP 	Fixation: autoDraw = False
+122.2931 	EXP 	text: autoDraw = False
+122.2931 	EXP 	text: height = np.float64(0.05)
+122.2931 	EXP 	text: height = np.float64(0.05)
+122.2931 	EXP 	text: height = np.float64(0.05)
+122.2931 	EXP 	text: text = 'GBP £1 today  or £2 after 180 days '
+122.2931 	EXP 	Fixation: autoDraw = True
+122.4767 	EXP 	Device response: <KeyPress from None: t=122.273769200081, value=t, duration=0.18807069980539382>
+123.2765 	INFO 	Keyboard events cleared
+123.2763 	EXP 	text: autoDraw = True
+123.2932 	EXP 	Fixation: autoDraw = False
+123.8270 	EXP 	Device response: <KeyPress from None: t=123.82279999996535, value=t, duration=None>
+123.8274 	EXP 	New trial (rep=0, index=54): <Trial 54 (54 in rep 0) data={'reward_today': '£1000', 'future_reward': '£1010', 'delay': np.int64(7), 'thisN': 54, 'thisTrialN': 54, 'thisRepN': 0}>
+123.8360 	DATA 	Keypress: t
+123.8430 	EXP 	Fixation: autoDraw = False
+123.8430 	EXP 	text: autoDraw = False
+123.8430 	EXP 	text: height = np.float64(0.05)
+123.8430 	EXP 	text: height = np.float64(0.05)
+123.8430 	EXP 	text: height = np.float64(0.05)
+123.8430 	EXP 	text: text = 'GBP £1000 today  or £1010 after 7 days '
+123.8430 	EXP 	Fixation: autoDraw = True
+124.0270 	EXP 	Device response: <KeyPress from None: t=123.82279999996535, value=t, duration=0.19853940000757575>
+124.8264 	INFO 	Keyboard events cleared
+124.8262 	EXP 	text: autoDraw = True
+124.8430 	EXP 	Fixation: autoDraw = False
+125.1603 	EXP 	Device response: <KeyPress from None: t=125.15731070004404, value=t, duration=None>
+125.1607 	EXP 	New trial (rep=0, index=55): <Trial 55 (55 in rep 0) data={'reward_today': '£10', 'future_reward': '£20', 'delay': np.int64(365), 'thisN': 55, 'thisTrialN': 55, 'thisRepN': 0}>
+125.1687 	DATA 	Keypress: t
+125.1763 	EXP 	Fixation: autoDraw = False
+125.1763 	EXP 	text: autoDraw = False
+125.1763 	EXP 	text: height = np.float64(0.05)
+125.1763 	EXP 	text: height = np.float64(0.05)
+125.1763 	EXP 	text: height = np.float64(0.05)
+125.1763 	EXP 	text: text = 'GBP £10 today  or £20 after 365 days '
+125.1763 	EXP 	Fixation: autoDraw = True
+125.3936 	EXP 	Device response: <KeyPress from None: t=125.15731070004404, value=t, duration=0.2248360998928547>
+126.1601 	INFO 	Keyboard events cleared
+126.1600 	EXP 	text: autoDraw = True
+126.1765 	EXP 	Fixation: autoDraw = False
+126.6938 	EXP 	Device response: <KeyPress from None: t=126.69116239994764, value=t, duration=None>
+126.6943 	EXP 	New trial (rep=0, index=56): <Trial 56 (56 in rep 0) data={'reward_today': '£50', 'future_reward': '£60', 'delay': np.int64(150), 'thisN': 56, 'thisTrialN': 56, 'thisRepN': 0}>
+126.7022 	DATA 	Keypress: t
+126.7099 	EXP 	Fixation: autoDraw = False
+126.7099 	EXP 	text: autoDraw = False
+126.7099 	EXP 	text: height = np.float64(0.05)
+126.7099 	EXP 	text: height = np.float64(0.05)
+126.7099 	EXP 	text: height = np.float64(0.05)
+126.7099 	EXP 	text: text = 'GBP £50 today  or £60 after 150 days '
+126.7099 	EXP 	Fixation: autoDraw = True
+126.9103 	EXP 	Device response: <KeyPress from None: t=126.69116239994764, value=t, duration=0.20795170008204877>
+127.7102 	INFO 	Keyboard events cleared
+127.7101 	EXP 	Fixation: autoDraw = False
+127.7101 	EXP 	text: autoDraw = True
+128.5603 	EXP 	Device response: <KeyPress from None: t=128.54872129997239, value=t, duration=None>
+128.5608 	EXP 	New trial (rep=0, index=57): <Trial 57 (57 in rep 0) data={'reward_today': '£15', 'future_reward': '£16', 'delay': np.int64(14), 'thisN': 57, 'thisTrialN': 57, 'thisRepN': 0}>
+128.5696 	DATA 	Keypress: t
+128.5764 	EXP 	Fixation: autoDraw = False
+128.5764 	EXP 	text: autoDraw = False
+128.5764 	EXP 	text: height = np.float64(0.05)
+128.5764 	EXP 	text: height = np.float64(0.05)
+128.5764 	EXP 	text: height = np.float64(0.05)
+128.5764 	EXP 	text: text = 'GBP £15 today  or £16 after 14 days '
+128.5764 	EXP 	Fixation: autoDraw = True
+128.7604 	EXP 	Device response: <KeyPress from None: t=128.54872129997239, value=t, duration=0.19826840003952384>
+129.5602 	INFO 	Keyboard events cleared
+129.5601 	EXP 	text: autoDraw = True
+129.5766 	EXP 	Fixation: autoDraw = False
+130.1770 	EXP 	Device response: <KeyPress from None: t=130.17006769985892, value=t, duration=None>
+130.1775 	EXP 	New trial (rep=0, index=58): <Trial 58 (58 in rep 0) data={'reward_today': '£70', 'future_reward': '£80', 'delay': np.int64(60), 'thisN': 58, 'thisTrialN': 58, 'thisRepN': 0}>
+130.1848 	DATA 	Keypress: t
+130.1931 	EXP 	Fixation: autoDraw = False
+130.1931 	EXP 	text: autoDraw = False
+130.1931 	EXP 	text: height = np.float64(0.05)
+130.1931 	EXP 	text: height = np.float64(0.05)
+130.1931 	EXP 	text: height = np.float64(0.05)
+130.1931 	EXP 	text: text = 'GBP £70 today  or £80 after 60 days '
+130.1931 	EXP 	Fixation: autoDraw = True
+130.3937 	EXP 	Device response: <KeyPress from None: t=130.17006769985892, value=t, duration=0.21445530001074076>
+131.1934 	INFO 	Keyboard events cleared
+131.1932 	EXP 	Fixation: autoDraw = False
+131.1932 	EXP 	text: autoDraw = True
+131.5936 	EXP 	Device response: <KeyPress from None: t=131.58587319985963, value=t, duration=None>
+131.5941 	EXP 	New trial (rep=0, index=59): <Trial 59 (59 in rep 0) data={'reward_today': '£60', 'future_reward': '£90', 'delay': np.int64(365), 'thisN': 59, 'thisTrialN': 59, 'thisRepN': 0}>
+131.6023 	DATA 	Keypress: t
+131.6099 	EXP 	Fixation: autoDraw = False
+131.6099 	EXP 	text: autoDraw = False
+131.6099 	EXP 	text: height = np.float64(0.05)
+131.6099 	EXP 	text: height = np.float64(0.05)
+131.6099 	EXP 	text: height = np.float64(0.05)
+131.6099 	EXP 	text: text = 'GBP £60 today  or £90 after 365 days '
+131.6099 	EXP 	Fixation: autoDraw = True
+131.7936 	EXP 	Device response: <KeyPress from None: t=131.58587319985963, value=t, duration=0.19310110015794635>
+132.5934 	INFO 	Keyboard events cleared
+132.5932 	EXP 	text: autoDraw = True
+132.6099 	EXP 	Fixation: autoDraw = False
+133.2609 	DATA 	Keypress: t
+133.2766 	EXP 	Device response: <KeyPress from None: t=133.2595786000602, value=t, duration=None>
+133.2769 	EXP 	New trial (rep=0, index=60): <Trial 60 (60 in rep 0) data={'reward_today': '£500', 'future_reward': '£550', 'delay': np.int64(60), 'thisN': 60, 'thisTrialN': 60, 'thisRepN': 0}>
+133.2932 	EXP 	Fixation: autoDraw = False
+133.2932 	EXP 	text: autoDraw = False
+133.2932 	EXP 	text: height = np.float64(0.05)
+133.2932 	EXP 	text: height = np.float64(0.05)
+133.2932 	EXP 	text: height = np.float64(0.05)
+133.2932 	EXP 	text: text = 'GBP £500 today  or £550 after 60 days '
+133.2932 	EXP 	Fixation: autoDraw = True
+133.4771 	EXP 	Device response: <KeyPress from None: t=133.2595786000602, value=t, duration=0.21114329993724823>
+134.2769 	INFO 	Keyboard events cleared
+134.2767 	EXP 	text: autoDraw = True
+134.2930 	EXP 	Fixation: autoDraw = False
+135.6463 	DATA 	Keypress: t
+135.6604 	EXP 	Device response: <KeyPress from None: t=135.6453438999597, value=t, duration=None>
+135.6608 	EXP 	New trial (rep=0, index=61): <Trial 61 (61 in rep 0) data={'reward_today': '£20', 'future_reward': '£25', 'delay': np.int64(90), 'thisN': 61, 'thisTrialN': 61, 'thisRepN': 0}>
+135.6766 	EXP 	Fixation: autoDraw = False
+135.6766 	EXP 	text: autoDraw = False
+135.6766 	EXP 	text: height = np.float64(0.05)
+135.6766 	EXP 	text: height = np.float64(0.05)
+135.6766 	EXP 	text: height = np.float64(0.05)
+135.6766 	EXP 	text: text = 'GBP £20 today  or £25 after 90 days '
+135.6766 	EXP 	Fixation: autoDraw = True
+135.8268 	EXP 	Device response: <KeyPress from None: t=135.6453438999597, value=t, duration=0.17936539999209344>
+136.6602 	INFO 	Keyboard events cleared
+136.6601 	EXP 	text: autoDraw = True
+136.6766 	EXP 	Fixation: autoDraw = False
+137.1958 	DATA 	Keypress: t
+137.2104 	EXP 	Device response: <KeyPress from None: t=137.1936899998691, value=t, duration=None>
+137.2110 	EXP 	New trial (rep=0, index=62): <Trial 62 (62 in rep 0) data={'reward_today': '£200', 'future_reward': '£220', 'delay': np.int64(90), 'thisN': 62, 'thisTrialN': 62, 'thisRepN': 0}>
+137.2265 	EXP 	Fixation: autoDraw = False
+137.2265 	EXP 	text: autoDraw = False
+137.2265 	EXP 	text: height = np.float64(0.05)
+137.2265 	EXP 	text: height = np.float64(0.05)
+137.2265 	EXP 	text: height = np.float64(0.05)
+137.2265 	EXP 	text: text = 'GBP £200 today  or £220 after 90 days '
+137.2265 	EXP 	Fixation: autoDraw = True
+137.4106 	EXP 	Device response: <KeyPress from None: t=137.1936899998691, value=t, duration=0.20256950007751584>
+138.2101 	INFO 	Keyboard events cleared
+138.2099 	EXP 	text: autoDraw = True
+138.2266 	EXP 	Fixation: autoDraw = False
+139.2771 	EXP 	Device response: <KeyPress from None: t=139.26749849994667, value=t, duration=None>
+139.2775 	EXP 	New trial (rep=0, index=63): <Trial 63 (63 in rep 0) data={'reward_today': '£25', 'future_reward': '£30', 'delay': np.int64(120), 'thisN': 63, 'thisTrialN': 63, 'thisRepN': 0}>
+139.2841 	DATA 	Keypress: t
+139.2933 	EXP 	Fixation: autoDraw = False
+139.2933 	EXP 	text: autoDraw = False
+139.2933 	EXP 	text: height = np.float64(0.05)
+139.2933 	EXP 	text: height = np.float64(0.05)
+139.2933 	EXP 	text: height = np.float64(0.05)
+139.2933 	EXP 	text: text = 'GBP £25 today  or £30 after 120 days '
+139.2933 	EXP 	Fixation: autoDraw = True
+139.4938 	EXP 	Device response: <KeyPress from None: t=139.26749849994667, value=t, duration=0.22544650011695921>
+140.2769 	INFO 	Keyboard events cleared
+140.2767 	EXP 	text: autoDraw = True
+140.2932 	EXP 	Fixation: autoDraw = False
+140.8607 	EXP 	Device response: <KeyPress from None: t=140.85260519990698, value=t, duration=None>
+140.8611 	EXP 	New trial (rep=0, index=64): <Trial 64 (64 in rep 0) data={'reward_today': '£20', 'future_reward': '£21', 'delay': np.int64(7), 'thisN': 64, 'thisTrialN': 64, 'thisRepN': 0}>
+140.8672 	DATA 	Keypress: t
+140.8767 	EXP 	Fixation: autoDraw = False
+140.8767 	EXP 	text: autoDraw = False
+140.8767 	EXP 	text: height = np.float64(0.05)
+140.8767 	EXP 	text: height = np.float64(0.05)
+140.8767 	EXP 	text: height = np.float64(0.05)
+140.8767 	EXP 	text: text = 'GBP £20 today  or £21 after 7 days '
+140.8767 	EXP 	Fixation: autoDraw = True
+141.0939 	EXP 	Device response: <KeyPress from None: t=140.85260519990698, value=t, duration=0.23099690000526607>
+141.8602 	INFO 	Keyboard events cleared
+141.8600 	EXP 	text: autoDraw = True
+141.8765 	EXP 	Fixation: autoDraw = False
+142.4127 	DATA 	Keypress: t
+142.4270 	EXP 	Device response: <KeyPress from None: t=142.40959910000674, value=t, duration=None>
+142.4274 	EXP 	New trial (rep=0, index=65): <Trial 65 (65 in rep 0) data={'reward_today': '£40', 'future_reward': '£50', 'delay': np.int64(180), 'thisN': 65, 'thisTrialN': 65, 'thisRepN': 0}>
+142.4435 	EXP 	Fixation: autoDraw = False
+142.4435 	EXP 	text: autoDraw = False
+142.4435 	EXP 	text: height = np.float64(0.05)
+142.4435 	EXP 	text: height = np.float64(0.05)
+142.4435 	EXP 	text: height = np.float64(0.05)
+142.4435 	EXP 	text: text = 'GBP £40 today  or £50 after 180 days '
+142.4435 	EXP 	Fixation: autoDraw = True
+142.6271 	EXP 	Device response: <KeyPress from None: t=142.40959910000674, value=t, duration=0.21459560003131628>
+143.4268 	INFO 	Keyboard events cleared
+143.4266 	EXP 	text: autoDraw = True
+143.4435 	EXP 	Fixation: autoDraw = False
+144.1272 	EXP 	Device response: <KeyPress from None: t=144.12568240007386, value=t, duration=None>
+144.1277 	EXP 	New trial (rep=0, index=66): <Trial 66 (66 in rep 0) data={'reward_today': '£150', 'future_reward': '£300', 'delay': np.int64(1095), 'thisN': 66, 'thisTrialN': 66, 'thisRepN': 0}>
+144.1354 	DATA 	Keypress: t
+144.1435 	EXP 	Fixation: autoDraw = False
+144.1435 	EXP 	text: autoDraw = False
+144.1435 	EXP 	text: height = np.float64(0.05)
+144.1435 	EXP 	text: height = np.float64(0.05)
+144.1435 	EXP 	text: height = np.float64(0.05)
+144.1435 	EXP 	text: text = 'GBP £150 today  or £300 after 1095 days '
+144.1435 	EXP 	Fixation: autoDraw = True
+144.3270 	EXP 	Device response: <KeyPress from None: t=144.12568240007386, value=t, duration=0.1986031997948885>
+145.1270 	INFO 	Keyboard events cleared
+145.1268 	EXP 	text: autoDraw = True
+145.1435 	EXP 	Fixation: autoDraw = False
+147.0276 	EXP 	Device response: <KeyPress from None: t=147.0270070999395, value=l, duration=None>
+147.0280 	EXP 	New trial (rep=0, index=67): <Trial 67 (67 in rep 0) data={'reward_today': '£500', 'future_reward': '£2000', 'delay': np.int64(3650), 'thisN': 67, 'thisTrialN': 67, 'thisRepN': 0}>
+147.0376 	DATA 	Keypress: l
+147.0435 	EXP 	Fixation: autoDraw = False
+147.0435 	EXP 	text: autoDraw = False
+147.0435 	EXP 	text: height = np.float64(0.05)
+147.0435 	EXP 	text: height = np.float64(0.05)
+147.0435 	EXP 	text: height = np.float64(0.05)
+147.0435 	EXP 	text: text = 'GBP £500 today  or £2000 after 3650 days '
+147.0435 	EXP 	Fixation: autoDraw = True
+147.2111 	EXP 	Device response: <KeyPress from None: t=147.0270070999395, value=l, duration=0.17139860009774566>
+148.0268 	INFO 	Keyboard events cleared
+148.0266 	EXP 	text: autoDraw = True
+148.0436 	EXP 	Fixation: autoDraw = False
+149.7441 	EXP 	Device response: <KeyPress from None: t=149.7311378000304, value=l, duration=None>
+149.7445 	EXP 	New trial (rep=0, index=68): <Trial 68 (68 in rep 0) data={'reward_today': '£200', 'future_reward': '£500', 'delay': np.int64(1825), 'thisN': 68, 'thisTrialN': 68, 'thisRepN': 0}>
+149.7526 	DATA 	Keypress: l
+149.7601 	EXP 	Fixation: autoDraw = False
+149.7601 	EXP 	text: autoDraw = False
+149.7601 	EXP 	text: height = np.float64(0.05)
+149.7601 	EXP 	text: height = np.float64(0.05)
+149.7601 	EXP 	text: height = np.float64(0.05)
+149.7601 	EXP 	text: text = 'GBP £200 today  or £500 after 1825 days '
+149.7601 	EXP 	Fixation: autoDraw = True
+149.9106 	EXP 	Device response: <KeyPress from None: t=149.7311378000304, value=l, duration=0.1734499998856336>
+150.7435 	INFO 	Keyboard events cleared
+150.7433 	EXP 	text: autoDraw = True
+150.7601 	EXP 	Fixation: autoDraw = False
+151.6438 	EXP 	Device response: <KeyPress from None: t=151.63851589988917, value=t, duration=None>
+151.6443 	EXP 	New trial (rep=0, index=69): <Trial 69 (69 in rep 0) data={'reward_today': '£200', 'future_reward': '£500', 'delay': np.int64(1825), 'thisN': 69, 'thisTrialN': 69, 'thisRepN': 0}>
+151.6458 	DATA 	Keypress: t
+151.6603 	EXP 	Fixation: autoDraw = False
+151.6603 	EXP 	text: autoDraw = False
+151.6603 	EXP 	text: text = 'GBP £200 today  or £500 after 1825 days '
+151.6603 	EXP 	Fixation: autoDraw = True
+151.8610 	EXP 	Device response: <KeyPress from None: t=151.63851589988917, value=t, duration=0.20825050002895296>
+152.6438 	INFO 	Keyboard events cleared
+152.6435 	EXP 	text: autoDraw = True
+152.6602 	EXP 	Fixation: autoDraw = False
+153.3464 	DATA 	Keypress: t
+153.3609 	EXP 	Device response: <KeyPress from None: t=153.34452080004849, value=t, duration=None>
+153.3613 	EXP 	New trial (rep=0, index=70): <Trial 70 (70 in rep 0) data={'reward_today': '£10', 'future_reward': '£20', 'delay': np.int64(365), 'thisN': 70, 'thisTrialN': 70, 'thisRepN': 0}>
+153.3769 	EXP 	Fixation: autoDraw = False
+153.3769 	EXP 	text: autoDraw = False
+153.3769 	EXP 	text: height = np.float64(0.05)
+153.3769 	EXP 	text: height = np.float64(0.05)
+153.3769 	EXP 	text: height = np.float64(0.05)
+153.3769 	EXP 	text: text = 'GBP £10 today  or £20 after 365 days '
+153.3769 	EXP 	Fixation: autoDraw = True
+153.5771 	EXP 	Device response: <KeyPress from None: t=153.34452080004849, value=t, duration=0.225086199818179>
+154.3768 	INFO 	Keyboard events cleared
+154.3766 	EXP 	Fixation: autoDraw = False
+154.3766 	EXP 	text: autoDraw = True
+154.9441 	EXP 	Device response: <KeyPress from None: t=154.94090699986555, value=t, duration=None>
+154.9446 	EXP 	New trial (rep=0, index=71): <Trial 71 (71 in rep 0) data={'reward_today': '£20', 'future_reward': '£35', 'delay': np.int64(365), 'thisN': 71, 'thisTrialN': 71, 'thisRepN': 0}>
+154.9520 	DATA 	Keypress: t
+154.9605 	EXP 	Fixation: autoDraw = False
+154.9605 	EXP 	text: autoDraw = False
+154.9605 	EXP 	text: height = np.float64(0.05)
+154.9605 	EXP 	text: height = np.float64(0.05)
+154.9605 	EXP 	text: height = np.float64(0.05)
+154.9605 	EXP 	text: text = 'GBP £20 today  or £35 after 365 days '
+154.9605 	EXP 	Fixation: autoDraw = True
+155.1441 	EXP 	Device response: <KeyPress from None: t=154.94090699986555, value=t, duration=0.19895270001143217>
+155.9438 	INFO 	Keyboard events cleared
+155.9436 	EXP 	text: autoDraw = True
+155.9601 	EXP 	Fixation: autoDraw = False
+157.2109 	EXP 	Device response: <KeyPress from None: t=157.2038368000649, value=t, duration=None>
+157.2114 	EXP 	New trial (rep=0, index=72): <Trial 72 (72 in rep 0) data={'reward_today': '£250', 'future_reward': '£260', 'delay': np.int64(30), 'thisN': 72, 'thisTrialN': 72, 'thisRepN': 0}>
+157.2196 	DATA 	Keypress: t
+157.2269 	EXP 	Fixation: autoDraw = False
+157.2269 	EXP 	text: autoDraw = False
+157.2269 	EXP 	text: height = np.float64(0.05)
+157.2269 	EXP 	text: height = np.float64(0.05)
+157.2269 	EXP 	text: height = np.float64(0.05)
+157.2269 	EXP 	text: text = 'GBP £250 today  or £260 after 30 days '
+157.2269 	EXP 	Fixation: autoDraw = True
+157.4107 	EXP 	Device response: <KeyPress from None: t=157.2038368000649, value=t, duration=0.19795059994794428>
+158.2107 	INFO 	Keyboard events cleared
+158.2105 	EXP 	text: autoDraw = True
+158.2270 	EXP 	Fixation: autoDraw = False
+159.5440 	EXP 	Device response: <KeyPress from None: t=159.54256339999847, value=t, duration=None>
+159.5444 	EXP 	New trial (rep=0, index=73): <Trial 73 (73 in rep 0) data={'reward_today': '£200', 'future_reward': '£300', 'delay': np.int64(365), 'thisN': 73, 'thisTrialN': 73, 'thisRepN': 0}>
+159.5534 	DATA 	Keypress: t
+159.5604 	EXP 	Fixation: autoDraw = False
+159.5604 	EXP 	text: autoDraw = False
+159.5604 	EXP 	text: height = np.float64(0.05)
+159.5604 	EXP 	text: height = np.float64(0.05)
+159.5604 	EXP 	text: height = np.float64(0.05)
+159.5604 	EXP 	text: text = 'GBP £200 today  or £300 after 365 days '
+159.5604 	EXP 	Fixation: autoDraw = True
+159.7441 	EXP 	Device response: <KeyPress from None: t=159.54256339999847, value=t, duration=0.19910779991187155>
+160.5438 	INFO 	Keyboard events cleared
+160.5436 	EXP 	text: autoDraw = True
+160.5606 	EXP 	Fixation: autoDraw = False
+161.2109 	EXP 	Device response: <KeyPress from None: t=161.19993470003828, value=t, duration=None>
+161.2114 	EXP 	New trial (rep=0, index=74): <Trial 74 (74 in rep 0) data={'reward_today': '£150', 'future_reward': '£165', 'delay': np.int64(60), 'thisN': 74, 'thisTrialN': 74, 'thisRepN': 0}>
+161.2199 	DATA 	Keypress: t
+161.2270 	EXP 	Fixation: autoDraw = False
+161.2270 	EXP 	text: autoDraw = False
+161.2270 	EXP 	text: height = np.float64(0.05)
+161.2270 	EXP 	text: height = np.float64(0.05)
+161.2270 	EXP 	text: height = np.float64(0.05)
+161.2270 	EXP 	text: text = 'GBP £150 today  or £165 after 60 days '
+161.2270 	EXP 	Fixation: autoDraw = True
+161.4108 	EXP 	Device response: <KeyPress from None: t=161.19993470003828, value=t, duration=0.1981197998393327>
+162.2105 	INFO 	Keyboard events cleared
+162.2104 	EXP 	text: autoDraw = True
+162.2271 	EXP 	Fixation: autoDraw = False
+162.8443 	EXP 	Device response: <KeyPress from None: t=162.8432547999546, value=t, duration=None>
+162.8448 	EXP 	New trial (rep=0, index=75): <Trial 75 (75 in rep 0) data={'reward_today': '£100', 'future_reward': '£200', 'delay': np.int64(365), 'thisN': 75, 'thisTrialN': 75, 'thisRepN': 0}>
+162.8529 	DATA 	Keypress: t
+162.8603 	EXP 	Fixation: autoDraw = False
+162.8603 	EXP 	text: autoDraw = False
+162.8603 	EXP 	text: height = np.float64(0.05)
+162.8603 	EXP 	text: height = np.float64(0.05)
+162.8603 	EXP 	text: height = np.float64(0.05)
+162.8603 	EXP 	text: text = 'GBP £100 today  or £200 after 365 days '
+162.8603 	EXP 	Fixation: autoDraw = True
+163.0441 	EXP 	Device response: <KeyPress from None: t=162.8432547999546, value=t, duration=0.19797570002265275>
+163.8606 	INFO 	Keyboard events cleared
+163.8604 	EXP 	Fixation: autoDraw = False
+163.8604 	EXP 	text: autoDraw = True
+164.6790 	DATA 	Keypress: t
+164.6944 	EXP 	Device response: <KeyPress from None: t=164.67796389991418, value=t, duration=None>
+164.6949 	EXP 	New trial (rep=0, index=76): <Trial 76 (76 in rep 0) data={'reward_today': '£25', 'future_reward': '£40', 'delay': np.int64(270), 'thisN': 76, 'thisTrialN': 76, 'thisRepN': 0}>
+164.7106 	EXP 	Fixation: autoDraw = False
+164.7106 	EXP 	text: autoDraw = False
+164.7106 	EXP 	text: height = np.float64(0.05)
+164.7106 	EXP 	text: height = np.float64(0.05)
+164.7106 	EXP 	text: height = np.float64(0.05)
+164.7106 	EXP 	text: text = 'GBP £25 today  or £40 after 270 days '
+164.7106 	EXP 	Fixation: autoDraw = True
+164.9109 	EXP 	Device response: <KeyPress from None: t=164.67796389991418, value=t, duration=0.22404680005274713>
+165.6941 	INFO 	Keyboard events cleared
+165.6940 	EXP 	text: autoDraw = True
+165.7106 	EXP 	Fixation: autoDraw = False
+166.4774 	EXP 	Device response: <KeyPress from None: t=166.47223509987816, value=t, duration=None>
+166.4779 	EXP 	New trial (rep=0, index=77): <Trial 77 (77 in rep 0) data={'reward_today': '£20', 'future_reward': '£25', 'delay': np.int64(90), 'thisN': 77, 'thisTrialN': 77, 'thisRepN': 0}>
+166.4864 	DATA 	Keypress: t
+166.4939 	EXP 	Fixation: autoDraw = False
+166.4939 	EXP 	text: autoDraw = False
+166.4939 	EXP 	text: height = np.float64(0.05)
+166.4939 	EXP 	text: height = np.float64(0.05)
+166.4939 	EXP 	text: height = np.float64(0.05)
+166.4939 	EXP 	text: text = 'GBP £20 today  or £25 after 90 days '
+166.4939 	EXP 	Fixation: autoDraw = True
+166.6943 	EXP 	Device response: <KeyPress from None: t=166.47223509987816, value=t, duration=0.20900220004841685>
+167.4773 	INFO 	Keyboard events cleared
+167.4772 	EXP 	text: autoDraw = True
+167.4938 	EXP 	Fixation: autoDraw = False
+168.1445 	EXP 	Device response: <KeyPress from None: t=168.1298237000592, value=t, duration=None>
+168.1449 	EXP 	New trial (rep=0, index=78): <Trial 78 (78 in rep 0) data={'reward_today': '£180', 'future_reward': '£200', 'delay': np.int64(90), 'thisN': 78, 'thisTrialN': 78, 'thisRepN': 0}>
+168.1533 	DATA 	Keypress: t
+168.1603 	EXP 	Fixation: autoDraw = False
+168.1603 	EXP 	text: autoDraw = False
+168.1603 	EXP 	text: height = np.float64(0.05)
+168.1603 	EXP 	text: height = np.float64(0.05)
+168.1603 	EXP 	text: height = np.float64(0.05)
+168.1603 	EXP 	text: text = 'GBP £180 today  or £200 after 90 days '
+168.1603 	EXP 	Fixation: autoDraw = True
+168.3442 	EXP 	Device response: <KeyPress from None: t=168.1298237000592, value=t, duration=0.20270509994588792>
+169.1606 	INFO 	Keyboard events cleared
+169.1605 	EXP 	Fixation: autoDraw = False
+169.1605 	EXP 	text: autoDraw = True
+170.1774 	EXP 	Device response: <KeyPress from None: t=170.1737927000504, value=t, duration=None>
+170.1778 	EXP 	New trial (rep=0, index=79): <Trial 79 (79 in rep 0) data={'reward_today': '£50', 'future_reward': '£100', 'delay': np.int64(365), 'thisN': 79, 'thisTrialN': 79, 'thisRepN': 0}>
+170.1858 	DATA 	Keypress: t
+170.1940 	EXP 	Fixation: autoDraw = False
+170.1940 	EXP 	text: autoDraw = False
+170.1940 	EXP 	text: height = np.float64(0.05)
+170.1940 	EXP 	text: height = np.float64(0.05)
+170.1940 	EXP 	text: height = np.float64(0.05)
+170.1940 	EXP 	text: text = 'GBP £50 today  or £100 after 365 days '
+170.1940 	EXP 	Fixation: autoDraw = True
+170.3779 	EXP 	Device response: <KeyPress from None: t=170.1737927000504, value=t, duration=0.19908489985391498>
+171.1772 	INFO 	Keyboard events cleared
+171.1770 	EXP 	text: autoDraw = True
+171.1938 	EXP 	Fixation: autoDraw = False
+171.8774 	EXP 	Device response: <KeyPress from None: t=171.8674407999497, value=t, duration=None>
+171.8779 	EXP 	New trial (rep=0, index=80): <Trial 80 (80 in rep 0) data={'reward_today': '£80', 'future_reward': '£120', 'delay': np.int64(365), 'thisN': 80, 'thisTrialN': 80, 'thisRepN': 0}>
+171.8871 	DATA 	Keypress: t
+171.8940 	EXP 	Fixation: autoDraw = False
+171.8940 	EXP 	text: autoDraw = False
+171.8940 	EXP 	text: height = np.float64(0.05)
+171.8940 	EXP 	text: height = np.float64(0.05)
+171.8940 	EXP 	text: height = np.float64(0.05)
+171.8940 	EXP 	text: text = 'GBP £80 today  or £120 after 365 days '
+171.8940 	EXP 	Fixation: autoDraw = True
+172.0776 	EXP 	Device response: <KeyPress from None: t=171.8674407999497, value=t, duration=0.20428139995783567>
+172.8770 	INFO 	Keyboard events cleared
+172.8768 	EXP 	text: autoDraw = True
+172.8940 	EXP 	Fixation: autoDraw = False
+173.4945 	EXP 	Device response: <KeyPress from None: t=173.4846308999695, value=t, duration=None>
+173.4949 	EXP 	New trial (rep=0, index=81): <Trial 81 (81 in rep 0) data={'reward_today': '£200', 'future_reward': '£220', 'delay': np.int64(90), 'thisN': 81, 'thisTrialN': 81, 'thisRepN': 0}>
+173.5027 	DATA 	Keypress: t
+173.5107 	EXP 	Fixation: autoDraw = False
+173.5107 	EXP 	text: autoDraw = False
+173.5107 	EXP 	text: height = np.float64(0.05)
+173.5107 	EXP 	text: height = np.float64(0.05)
+173.5107 	EXP 	text: height = np.float64(0.05)
+173.5107 	EXP 	text: text = 'GBP £200 today  or £220 after 90 days '
+173.5107 	EXP 	Fixation: autoDraw = True
+173.7276 	EXP 	Device response: <KeyPress from None: t=173.4846308999695, value=t, duration=0.22966339997947216>
+174.5106 	INFO 	Keyboard events cleared
+174.5104 	EXP 	Fixation: autoDraw = False
+174.5104 	EXP 	text: autoDraw = True
+175.1774 	EXP 	Device response: <KeyPress from None: t=175.1645066998899, value=t, duration=None>
+175.1778 	EXP 	New trial (rep=0, index=82): <Trial 82 (82 in rep 0) data={'reward_today': '£50', 'future_reward': '£500', 'delay': np.int64(3650), 'thisN': 82, 'thisTrialN': 82, 'thisRepN': 0}>
+175.1862 	DATA 	Keypress: t
+175.1937 	EXP 	Fixation: autoDraw = False
+175.1937 	EXP 	text: autoDraw = False
+175.1937 	EXP 	text: height = np.float64(0.05)
+175.1937 	EXP 	text: height = np.float64(0.05)
+175.1937 	EXP 	text: height = np.float64(0.05)
+175.1937 	EXP 	text: text = 'GBP £50 today  or £500 after 3650 days '
+175.1937 	EXP 	Fixation: autoDraw = True
+175.4111 	EXP 	Device response: <KeyPress from None: t=175.1645066998899, value=t, duration=0.23114709998480976>
+176.1774 	INFO 	Keyboard events cleared
+176.1772 	EXP 	text: autoDraw = True
+176.1941 	EXP 	Fixation: autoDraw = False
+177.6444 	EXP 	Device response: <KeyPress from None: t=177.63493239996023, value=l, duration=None>
+177.6448 	EXP 	New trial (rep=0, index=83): <Trial 83 (83 in rep 0) data={'reward_today': '£120', 'future_reward': '£200', 'delay': np.int64(730), 'thisN': 83, 'thisTrialN': 83, 'thisRepN': 0}>
+177.6526 	DATA 	Keypress: l
+177.6605 	EXP 	Fixation: autoDraw = False
+177.6605 	EXP 	text: autoDraw = False
+177.6605 	EXP 	text: height = np.float64(0.05)
+177.6605 	EXP 	text: height = np.float64(0.05)
+177.6605 	EXP 	text: height = np.float64(0.05)
+177.6605 	EXP 	text: text = 'GBP £120 today  or £200 after 730 days '
+177.6605 	EXP 	Fixation: autoDraw = True
+177.7444 	EXP 	Device response: <KeyPress from None: t=177.63493239996023, value=l, duration=0.10280019999481738>
+178.6442 	INFO 	Keyboard events cleared
+178.6440 	EXP 	text: autoDraw = True
+178.6606 	EXP 	Fixation: autoDraw = False
+179.5276 	EXP 	Device response: <KeyPress from None: t=179.52478430001065, value=t, duration=None>
+179.5280 	EXP 	New trial (rep=0, index=84): <Trial 84 (84 in rep 0) data={'reward_today': '£5', 'future_reward': '£10', 'delay': np.int64(180), 'thisN': 84, 'thisTrialN': 84, 'thisRepN': 0}>
+179.5350 	DATA 	Keypress: t
+179.5440 	EXP 	Fixation: autoDraw = False
+179.5440 	EXP 	text: autoDraw = False
+179.5440 	EXP 	text: height = np.float64(0.05)
+179.5440 	EXP 	text: height = np.float64(0.05)
+179.5440 	EXP 	text: height = np.float64(0.05)
+179.5440 	EXP 	text: text = 'GBP £5 today  or £10 after 180 days '
+179.5440 	EXP 	Fixation: autoDraw = True
+179.7276 	EXP 	Device response: <KeyPress from None: t=179.52478430001065, value=t, duration=0.1871245999354869>
+180.5274 	INFO 	Keyboard events cleared
+180.5273 	EXP 	text: autoDraw = True
+180.5441 	EXP 	Fixation: autoDraw = False
+181.3612 	EXP 	Device response: <KeyPress from None: t=181.34860050003044, value=t, duration=None>
+181.3617 	EXP 	New trial (rep=0, index=85): <Trial 85 (85 in rep 0) data={'reward_today': '£150', 'future_reward': '£300', 'delay': np.int64(1095), 'thisN': 85, 'thisTrialN': 85, 'thisRepN': 0}>
+181.3683 	DATA 	Keypress: t
+181.3774 	EXP 	Fixation: autoDraw = False
+181.3774 	EXP 	text: autoDraw = False
+181.3774 	EXP 	text: height = np.float64(0.05)
+181.3774 	EXP 	text: height = np.float64(0.05)
+181.3774 	EXP 	text: height = np.float64(0.05)
+181.3774 	EXP 	text: text = 'GBP £150 today  or £300 after 1095 days '
+181.3774 	EXP 	Fixation: autoDraw = True
+181.5615 	EXP 	Device response: <KeyPress from None: t=181.34860050003044, value=t, duration=0.20426149992272258>
+182.3610 	INFO 	Keyboard events cleared
+182.3609 	EXP 	text: autoDraw = True
+182.3772 	EXP 	Fixation: autoDraw = False
+184.4945 	EXP 	Device response: <KeyPress from None: t=184.49190789996646, value=t, duration=None>
+184.4949 	EXP 	New trial (rep=0, index=86): <Trial 86 (86 in rep 0) data={'reward_today': '£9', 'future_reward': '£15', 'delay': np.int64(180), 'thisN': 86, 'thisTrialN': 86, 'thisRepN': 0}>
+184.5035 	DATA 	Keypress: t
+184.5105 	EXP 	Fixation: autoDraw = False
+184.5105 	EXP 	text: autoDraw = False
+184.5105 	EXP 	text: height = np.float64(0.05)
+184.5105 	EXP 	text: height = np.float64(0.05)
+184.5105 	EXP 	text: height = np.float64(0.05)
+184.5105 	EXP 	text: text = 'GBP £9 today  or £15 after 180 days '
+184.5105 	EXP 	Fixation: autoDraw = True
+184.6776 	EXP 	Device response: <KeyPress from None: t=184.49190789996646, value=t, duration=0.17829270008951426>
+185.4944 	INFO 	Keyboard events cleared
+185.4940 	EXP 	text: autoDraw = True
+185.5109 	EXP 	Fixation: autoDraw = False
+187.2944 	EXP 	Device response: <KeyPress from None: t=187.2898899000138, value=t, duration=None>
+187.2948 	EXP 	New trial (rep=0, index=87): <Trial 87 (87 in rep 0) data={'reward_today': '£50', 'future_reward': '£100', 'delay': np.int64(365), 'thisN': 87, 'thisTrialN': 87, 'thisRepN': 0}>
+187.3028 	DATA 	Keypress: t
+187.3108 	EXP 	Fixation: autoDraw = False
+187.3108 	EXP 	text: autoDraw = False
+187.3108 	EXP 	text: height = np.float64(0.05)
+187.3108 	EXP 	text: height = np.float64(0.05)
+187.3108 	EXP 	text: height = np.float64(0.05)
+187.3108 	EXP 	text: text = 'GBP £50 today  or £100 after 365 days '
+187.3108 	EXP 	Fixation: autoDraw = True
+187.4778 	EXP 	Device response: <KeyPress from None: t=187.2898899000138, value=t, duration=0.18248179997317493>
+188.2945 	INFO 	Keyboard events cleared
+188.2943 	EXP 	text: autoDraw = True
+188.3110 	EXP 	Fixation: autoDraw = False
+188.8946 	EXP 	Device response: <KeyPress from None: t=188.88596049998887, value=t, duration=None>
+188.8950 	EXP 	New trial (rep=0, index=88): <Trial 88 (88 in rep 0) data={'reward_today': '£250', 'future_reward': '£300', 'delay': np.int64(180), 'thisN': 88, 'thisTrialN': 88, 'thisRepN': 0}>
+188.9032 	DATA 	Keypress: t
+188.9108 	EXP 	Fixation: autoDraw = False
+188.9108 	EXP 	text: autoDraw = False
+188.9108 	EXP 	text: height = np.float64(0.05)
+188.9108 	EXP 	text: height = np.float64(0.05)
+188.9108 	EXP 	text: height = np.float64(0.05)
+188.9108 	EXP 	text: text = 'GBP £250 today  or £300 after 180 days '
+188.9108 	EXP 	Fixation: autoDraw = True
+189.0946 	EXP 	Device response: <KeyPress from None: t=188.88596049998887, value=t, duration=0.19852430000901222>
+189.8943 	INFO 	Keyboard events cleared
+189.8942 	EXP 	text: autoDraw = True
+189.9108 	EXP 	Fixation: autoDraw = False
+191.5614 	EXP 	Device response: <KeyPress from None: t=191.5467660999857, value=t, duration=None>
+191.5618 	EXP 	New trial (rep=0, index=89): <Trial 89 (89 in rep 0) data={'reward_today': '£2', 'future_reward': '£3', 'delay': np.int64(120), 'thisN': 89, 'thisTrialN': 89, 'thisRepN': 0}>
+191.5706 	DATA 	Keypress: t
+191.5774 	EXP 	Fixation: autoDraw = False
+191.5774 	EXP 	text: autoDraw = False
+191.5774 	EXP 	text: height = np.float64(0.05)
+191.5774 	EXP 	text: height = np.float64(0.05)
+191.5774 	EXP 	text: height = np.float64(0.05)
+191.5774 	EXP 	text: text = 'GBP £2 today  or £3 after 120 days '
+191.5774 	EXP 	Fixation: autoDraw = True
+191.7781 	EXP 	Device response: <KeyPress from None: t=191.5467660999857, value=t, duration=0.21412839996628463>
+192.5612 	INFO 	Keyboard events cleared
+192.5611 	EXP 	text: autoDraw = True
+192.5776 	EXP 	Fixation: autoDraw = False
+193.1449 	EXP 	Device response: <KeyPress from None: t=193.13941970001906, value=t, duration=None>
+193.1454 	EXP 	New trial (rep=0, index=90): <Trial 90 (90 in rep 0) data={'reward_today': '£500', 'future_reward': '£1000', 'delay': np.int64(1095), 'thisN': 90, 'thisTrialN': 90, 'thisRepN': 0}>
+193.1548 	DATA 	Keypress: t
+193.1608 	EXP 	Fixation: autoDraw = False
+193.1608 	EXP 	text: autoDraw = False
+193.1608 	EXP 	text: height = np.float64(0.05)
+193.1608 	EXP 	text: height = np.float64(0.05)
+193.1608 	EXP 	text: height = np.float64(0.05)
+193.1608 	EXP 	text: text = 'GBP £500 today  or £1000 after 1095 days '
+193.1608 	EXP 	Fixation: autoDraw = True
+193.3448 	EXP 	Device response: <KeyPress from None: t=193.13941970001906, value=t, duration=0.18872409989126027>
+194.1610 	INFO 	Keyboard events cleared
+194.1608 	EXP 	Fixation: autoDraw = False
+194.1608 	EXP 	text: autoDraw = True
+195.4450 	EXP 	Device response: <KeyPress from None: t=195.43127549998462, value=t, duration=None>
+195.4455 	EXP 	New trial (rep=0, index=91): <Trial 91 (91 in rep 0) data={'reward_today': '£70', 'future_reward': '£150', 'delay': np.int64(1460), 'thisN': 91, 'thisTrialN': 91, 'thisRepN': 0}>
+195.4545 	DATA 	Keypress: t
+195.4608 	EXP 	Fixation: autoDraw = False
+195.4608 	EXP 	text: autoDraw = False
+195.4608 	EXP 	text: height = np.float64(0.05)
+195.4608 	EXP 	text: height = np.float64(0.05)
+195.4608 	EXP 	text: height = np.float64(0.05)
+195.4608 	EXP 	text: text = 'GBP £70 today  or £150 after 1460 days '
+195.4608 	EXP 	Fixation: autoDraw = True
+195.6619 	EXP 	Device response: <KeyPress from None: t=195.43127549998462, value=t, duration=0.22962310002185404>
+196.4614 	INFO 	Keyboard events cleared
+196.4613 	EXP 	Fixation: autoDraw = False
+196.4613 	EXP 	text: autoDraw = True
+197.2614 	EXP 	Device response: <KeyPress from None: t=197.24994320003316, value=t, duration=None>
+197.2620 	EXP 	New trial (rep=0, index=92): <Trial 92 (92 in rep 0) data={'reward_today': '£9', 'future_reward': '£12', 'delay': np.int64(90), 'thisN': 92, 'thisTrialN': 92, 'thisRepN': 0}>
+197.2702 	DATA 	Keypress: t
+197.2775 	EXP 	Fixation: autoDraw = False
+197.2775 	EXP 	text: autoDraw = False
+197.2775 	EXP 	text: height = np.float64(0.05)
+197.2775 	EXP 	text: height = np.float64(0.05)
+197.2775 	EXP 	text: height = np.float64(0.05)
+197.2775 	EXP 	text: text = 'GBP £9 today  or £12 after 90 days '
+197.2775 	EXP 	Fixation: autoDraw = True
+197.4613 	EXP 	Device response: <KeyPress from None: t=197.24994320003316, value=t, duration=0.20890549989417195>
+198.2611 	INFO 	Keyboard events cleared
+198.2610 	EXP 	text: autoDraw = True
+198.2776 	EXP 	Fixation: autoDraw = False
+199.1447 	EXP 	Device response: <KeyPress from None: t=199.140817000065, value=t, duration=None>
+199.1451 	EXP 	New trial (rep=0, index=93): <Trial 93 (93 in rep 0) data={'reward_today': '£1000', 'future_reward': '£5000', 'delay': np.int64(5475), 'thisN': 93, 'thisTrialN': 93, 'thisRepN': 0}>
+199.1537 	DATA 	Keypress: t
+199.1612 	EXP 	Fixation: autoDraw = False
+199.1612 	EXP 	text: autoDraw = False
+199.1612 	EXP 	text: height = np.float64(0.05)
+199.1612 	EXP 	text: height = np.float64(0.05)
+199.1612 	EXP 	text: height = np.float64(0.05)
+199.1612 	EXP 	text: text = 'GBP £1000 today  or £5000 after 5475 days '
+199.1612 	EXP 	Fixation: autoDraw = True
+199.3614 	EXP 	Device response: <KeyPress from None: t=199.140817000065, value=t, duration=0.2159309999551624>
+200.1446 	INFO 	Keyboard events cleared
+200.1444 	EXP 	text: autoDraw = True
+200.1609 	EXP 	Fixation: autoDraw = False
+201.1450 	EXP 	Device response: <KeyPress from None: t=201.13821960007772, value=l, duration=None>
+201.1454 	EXP 	New trial (rep=0, index=94): <Trial 94 (94 in rep 0) data={'reward_today': '£40', 'future_reward': '£42', 'delay': np.int64(30), 'thisN': 94, 'thisTrialN': 94, 'thisRepN': 0}>
+201.1539 	DATA 	Keypress: l
+201.1611 	EXP 	Fixation: autoDraw = False
+201.1611 	EXP 	text: autoDraw = False
+201.1611 	EXP 	text: height = np.float64(0.05)
+201.1611 	EXP 	text: height = np.float64(0.05)
+201.1611 	EXP 	text: height = np.float64(0.05)
+201.1611 	EXP 	text: text = 'GBP £40 today  or £42 after 30 days '
+201.1611 	EXP 	Fixation: autoDraw = True
+201.2948 	EXP 	Device response: <KeyPress from None: t=201.13821960007772, value=l, duration=0.14312329981476068>
+202.1612 	INFO 	Keyboard events cleared
+202.1611 	EXP 	Fixation: autoDraw = False
+202.1611 	EXP 	text: autoDraw = True
+202.8450 	EXP 	Device response: <KeyPress from None: t=202.83019570005126, value=t, duration=None>
+202.8457 	EXP 	New trial (rep=0, index=95): <Trial 95 (95 in rep 0) data={'reward_today': '£250', 'future_reward': '£1000', 'delay': np.int64(2555), 'thisN': 95, 'thisTrialN': 95, 'thisRepN': 0}>
+202.8540 	DATA 	Keypress: t
+202.8611 	EXP 	Fixation: autoDraw = False
+202.8611 	EXP 	text: autoDraw = False
+202.8611 	EXP 	text: height = np.float64(0.05)
+202.8611 	EXP 	text: height = np.float64(0.05)
+202.8611 	EXP 	text: height = np.float64(0.05)
+202.8611 	EXP 	text: text = 'GBP £250 today  or £1000 after 2555 days '
+202.8611 	EXP 	Fixation: autoDraw = True
+203.0280 	EXP 	Device response: <KeyPress from None: t=202.83019570005126, value=t, duration=0.19454259984195232>
+203.8614 	INFO 	Keyboard events cleared
+203.8612 	EXP 	Fixation: autoDraw = False
+203.8612 	EXP 	text: autoDraw = True
+206.0951 	EXP 	Device response: <KeyPress from None: t=206.09103909996338, value=l, duration=None>
+206.0957 	EXP 	New trial (rep=0, index=96): <Trial 96 (96 in rep 0) data={'reward_today': '£1000', 'future_reward': '£1500', 'delay': np.int64(730), 'thisN': 96, 'thisTrialN': 96, 'thisRepN': 0}>
+206.1046 	DATA 	Keypress: l
+206.1111 	EXP 	Fixation: autoDraw = False
+206.1111 	EXP 	text: autoDraw = False
+206.1111 	EXP 	text: height = np.float64(0.05)
+206.1111 	EXP 	text: height = np.float64(0.05)
+206.1111 	EXP 	text: height = np.float64(0.05)
+206.1111 	EXP 	text: text = 'GBP £1000 today  or £1500 after 730 days '
+206.1111 	EXP 	Fixation: autoDraw = True
+206.3122 	EXP 	Device response: <KeyPress from None: t=206.09103909996338, value=l, duration=0.21991529990918934>
+207.1112 	INFO 	Keyboard events cleared
+207.1110 	EXP 	Fixation: autoDraw = False
+207.1110 	EXP 	text: autoDraw = True
+209.0782 	EXP 	Device response: <KeyPress from None: t=209.07481350004673, value=l, duration=None>
+209.0786 	EXP 	New trial (rep=0, index=97): <Trial 97 (97 in rep 0) data={'reward_today': '£10', 'future_reward': '£200', 'delay': np.int64(3650), 'thisN': 97, 'thisTrialN': 97, 'thisRepN': 0}>
+209.0869 	DATA 	Keypress: l
+209.0944 	EXP 	Fixation: autoDraw = False
+209.0944 	EXP 	text: autoDraw = False
+209.0944 	EXP 	text: height = np.float64(0.05)
+209.0944 	EXP 	text: height = np.float64(0.05)
+209.0944 	EXP 	text: height = np.float64(0.05)
+209.0944 	EXP 	text: text = 'GBP £10 today  or £200 after 3650 days '
+209.0944 	EXP 	Fixation: autoDraw = True
+209.2949 	EXP 	Device response: <KeyPress from None: t=209.07481350004673, value=l, duration=0.20812879991717637>
+210.0778 	INFO 	Keyboard events cleared
+210.0776 	EXP 	text: autoDraw = True
+210.0945 	EXP 	Fixation: autoDraw = False
+210.8285 	EXP 	Device response: <KeyPress from None: t=210.81884319987148, value=t, duration=None>
+210.8289 	EXP 	New trial (rep=0, index=98): <Trial 98 (98 in rep 0) data={'reward_today': '£250', 'future_reward': '£260', 'delay': np.int64(30), 'thisN': 98, 'thisTrialN': 98, 'thisRepN': 0}>
+210.8365 	DATA 	Keypress: t
+210.8444 	EXP 	Fixation: autoDraw = False
+210.8444 	EXP 	text: autoDraw = False
+210.8444 	EXP 	text: height = np.float64(0.05)
+210.8444 	EXP 	text: height = np.float64(0.05)
+210.8444 	EXP 	text: height = np.float64(0.05)
+210.8444 	EXP 	text: text = 'GBP £250 today  or £260 after 30 days '
+210.8444 	EXP 	Fixation: autoDraw = True
+211.0450 	EXP 	Device response: <KeyPress from None: t=210.81884319987148, value=t, duration=0.2152751001995057>
+211.8281 	INFO 	Keyboard events cleared
+211.8279 	EXP 	text: autoDraw = True
+211.8444 	EXP 	Fixation: autoDraw = False
+213.8280 	EXP 	Device response: <KeyPress from None: t=213.82637119991705, value=t, duration=None>
+213.8284 	EXP 	New trial (rep=0, index=99): <Trial 99 (99 in rep 0) data={'reward_today': '£250', 'future_reward': '£500', 'delay': np.int64(1095), 'thisN': 99, 'thisTrialN': 99, 'thisRepN': 0}>
+213.8388 	DATA 	Keypress: t
+213.8445 	EXP 	Fixation: autoDraw = False
+213.8445 	EXP 	text: autoDraw = False
+213.8445 	EXP 	text: height = np.float64(0.05)
+213.8445 	EXP 	text: height = np.float64(0.05)
+213.8445 	EXP 	text: height = np.float64(0.05)
+213.8445 	EXP 	text: text = 'GBP £250 today  or £500 after 1095 days '
+213.8445 	EXP 	Fixation: autoDraw = True
+214.0283 	EXP 	Device response: <KeyPress from None: t=213.82637119991705, value=t, duration=0.1980119999498129>
+214.8279 	INFO 	Keyboard events cleared
+214.8278 	EXP 	text: autoDraw = True
+214.8445 	EXP 	Fixation: autoDraw = False
+216.1786 	EXP 	Device response: <KeyPress from None: t=216.1656098999083, value=t, duration=None>
+216.1798 	DATA 	Keypress: t
+216.1947 	EXP 	Fixation: autoDraw = False
+216.1947 	EXP 	text: autoDraw = False
+216.1950 	EXP 	delay discounting 6.0: status = STOPPED
+216.2508 	INFO 	saved data to 'C:\\Users\\SHREYANSHONI NANDI\\Downloads\\PsychoPy\\delay discounting 6.0\\data\\3_delay discounting 6.0_2025-10-31_16h10.43.623.csv'
+216.2547 	INFO 	saved data to C:\Users\SHREYANSHONI NANDI\Downloads\PsychoPy\delay discounting 6.0\data\3_delay discounting 6.0_2025-10-31_16h10.43.623.psydat
+216.6189 	WARNING 	Stopping key buffers but this could be dangerous ifother keyboards rely on the same.
+216.6942 	WARNING 	Stopping key buffers but this could be dangerous ifother keyboards rely on the same.
